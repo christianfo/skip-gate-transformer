@@ -133,7 +133,7 @@ measurements with `tools/compare_residual_scales.py` on TensorBoard logs.
 | M1 | `[x]` | Per-layer α for canonical gated L64 (skip42) — max 1.535 **at L64**, ramp 0.063 / 0.504 / 1.535 over L62–64. The control ramps too (1.00 → 1.66), so the discriminator is the middle collapse, not the end. Logged 2026-09-24 | done | §6.1 |
 | M2 | `[x]` | L32 and L96 — shape holds; collapsed fraction flat at 61–67%, not growing; L96 has a second residual island at L61–66 (L66 = 4.26). No §5.3 corroboration | done | §6.1, §5.3 |
 | M3 | `[x]` | Fine-tuning inherits (medians match to 3 dp). Δα < 0.05 holds through L13–60 (max 0.09), fails at open layers — TriviaQA moves L4 by 0.31. §6.3's claim needs that qualifier | done | §6.1, §6.3 |
-| M4 | `[x]` | Folded into W12. | LR audit (`memory/feedback_lr_audit.md`) before any number from 22, 12/19 or 25 enters a cross-run table | minutes | — |
+| M4 | `[x]` | Folded into W12. | LR audit (`CLAUDE.md`, Research / Data Quality) before any number from 22, 12/19 or 25 enters a cross-run table | minutes | — |
 
 Existing items the re-survey moves up: **22** (multi-seed) is the cheapest
 credibility multiplier against Zhao et al.'s noise-floor standard — consider

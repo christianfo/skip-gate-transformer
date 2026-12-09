@@ -134,6 +134,8 @@ python -m pytest tests/gpu/ -v   # Triton kernel correctness and gradient checks
 | [docs/code_cleanup_backlog.md](docs/code_cleanup_backlog.md) | Deferred code cleanups and design lessons |
 | [docs/archive/](docs/archive/) | Earlier planning and analysis documents the paper superseded |
 
+This repository starts from a single commit. The pull-request numbers (PR #1 to #71) and branch names that the documents cite belong to the private development history and cannot be opened here.
+
 ## Licence and citation
 
 Everything in this repository, code, paper and figures, is released under the [MIT licence](LICENSE).

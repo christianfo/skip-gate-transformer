@@ -139,7 +139,7 @@ Before publishing a depth-scaling or width-scaling table, verify the fine-tune l
 - TensorBoard: `Params/LearningRate_Trunk` (post-warmup peak = `args.lr`)
 - Checkpoint: `ckpt["optimizer"]["param_groups"][0]["initial_lr"]` — trunk group. Do **not** read `g['lr']`, which is the current cosine-decayed value.
 
-Incident: L96 fine-tunes ran at LR=5e-6 while L32/L64 used LR=1e-5; caught before publication but nearly invalidated the depth-scaling narrative. Full procedure in `memory/feedback_lr_audit.md`.
+Incident: L96 fine-tunes ran at LR=5e-6 while L32/L64 used LR=1e-5; caught before publication but nearly invalidated the depth-scaling narrative.
 
 **Canonical sources of truth**
 | What | Where |

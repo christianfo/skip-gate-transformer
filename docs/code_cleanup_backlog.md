@@ -27,7 +27,7 @@ for its last commit and for every tracked file that references it.
 | `legacy/` (2 files) | pre-May data loaders, nothing imports them; one has a corrupted header |
 | `.vscode/launch.json` | tracked although `.gitignore` excludes `.vscode/` |
 | `tools/rename_tb_tags.py` | one-off TensorBoard tag migration, done in June |
-| `bench/attribute_batched_bwd.py`, `bench/probe_dout_capture.py` | the batched-backward direction, abandoned in July (`memory/batched_bwd_abandoned.md`) |
+| `bench/attribute_batched_bwd.py`, `bench/probe_dout_capture.py` | the batched-backward direction, abandoned in July |
 | `Notebooks/launch_tensorboard.ipynb`, `Notebooks/local_bootstrap.ipynb` | March and May; referenced by nothing |
 | `SQuAD_L90_Fine-Tuning_Eval_Loss.png`, `SQuAD_L90_Fine-Tuning_F1-Clean.png`, `WikiText-103_L90_Pre-Training_Eval_Loss.png` | April, SQuAD 2.0 era; used only by README sections the pass drops |
 | `run_tests.py`, `docs/testing.md` | the unittest runner; CLAUDE.md and the runbook's test cell use `pytest`. Update the three references (both notebooks, README) |
@@ -60,6 +60,9 @@ for its last commit and for every tracked file that references it.
   `tools/loss_compare.py` (re-home its one reference when `testing.md` goes).
 
 ### Local branches to audit (added 2026-10-07)
+
+**Closed 2026-12-08.** The public repository started from a single commit, so none of these
+branches or stashes exists in it. They remain in the private development repository.
 
 Twenty-two local branches predate the current work. For each, compare its tip against the commit
 that absorbed it (squash merges defeat `--merged`); delete those with nothing `main` lacks, locally

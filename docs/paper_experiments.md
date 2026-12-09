@@ -134,8 +134,7 @@ middle — d=17 is 0.71 in the late bucket (44–64) against 0.14 in the mid buc
 (23–43), d=19 is 0.71 vs 0.12, d=16 is 0.66 vs 0.10 — while long distances invert
 it, d=42 being 0.96 mid against 0.23 late. A `custom:` pattern applies one flat
 distance set at every depth, so it averages that away. This is a second
-averaging error on top of the per-edge one already recorded in
-`memory/skip_pattern_mass_concentration.md` (distance-uniform selection retains
+averaging error on top of the per-edge one (distance-uniform selection retains
 54% of gate magnitude where a per-edge oracle retains 84%), and it predicts the
 custom run should underperform the dense default rather than approach it. If it
 does, a depth-varying pattern — different distance sets for the early, middle
@@ -161,8 +160,7 @@ the colon form in Colab commands and the space form locally. (Observed
 running faster than the dense default.
 
 **Expected outcome:** sparse patterns lose more downstream than in pre-train
-loss. `memory/skip_pattern_mass_concentration.md` argues why — gate mass is
-per-edge, not per-distance — and a prior session measured contiguous-21 at 56.93
+loss. The reason is that gate mass is per-edge, not per-distance. A prior session measured contiguous-21 at 56.93
 F1 against 60.66 dense (≈56% of the gain retained) at this configuration, a
 number that never reached `eval_results.md`. The value is converting that into a
 paper-grade table and retiring §5.5's stated limitation, not discovering it.
