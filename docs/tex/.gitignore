@@ -1,0 +1,13 @@
+# latexmk build products; paper_body.tex and refs.bib are generated but committed
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+_body.md
+main.pdf
+arxiv.zip

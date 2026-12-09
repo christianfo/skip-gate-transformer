@@ -1,0 +1,13 @@
+torch>=2.4.0
+numpy>=1.23.0
+tqdm>=4.66.0
+requests>=2.31.0
+tiktoken>=0.5.0
+datasets
+tensorboardX
+pytest>=8.0
+
+# GPU/Linux only: liger-kernel requires triton, which has no Windows wheels.
+# Both are optional at runtime (guarded imports in model.py) -- the CPU
+# fallback path activates automatically when they are absent.
+liger-kernel; platform_system == "Linux"

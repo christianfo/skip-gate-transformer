@@ -1,0 +1,2051 @@
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 825 | Skipped (no context): 175
+  Overall EM: 26.67% | Overall F1: 31.92%
+  Val Loss (all tokens) [LS=0.1]: 6.9144 | Val Loss (ans only) [LS=0.1]: 3.4674  (n=825)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb768_steps15000_from_wikitext-103
+Architecture: L64_H8_emb768
+------------------------------------------------------------
+  Scored: 825 | Skipped (no context): 175
+  Overall EM: 32.36% | Overall F1: 37.93%
+  Val Loss (all tokens) [LS=0.1]: 6.3529 | Val Loss (ans only) [LS=0.1]: 3.3485  (n=825)
+[DONE] triviaqa_gpt_L64_H8_emb768_steps15000_from_wikitext-103
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L32_H8_emb512_steps15000
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7990
+  Perplexity:     44.66
+  Top-1 Accuracy: 38.64%
+  Top-5 Accuracy: 60.07%
+  Tokens Evaluated: 25,600
+============================================================
+[DONE] wikitext-103_gpt_L32_H8_emb512_steps15000
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7472
+  Perplexity:     42.40
+  Top-1 Accuracy: 39.10%
+  Top-5 Accuracy: 60.70%
+  Tokens Evaluated: 25,600
+============================================================
+[DONE] wikitext-103_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L32_H8_emb768_steps15000
+Architecture: L32_H8_emb768
+------------------------------------------------------------
+  Val Loss:       3.6920
+  Perplexity:     40.13
+  Top-1 Accuracy: 39.98%
+  Top-5 Accuracy: 61.43%
+  Tokens Evaluated: 25,600
+============================================================
+[DONE] wikitext-103_gpt_L32_H8_emb768_steps15000
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L32_H8_emb512_steps15000
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7903
+  Perplexity:     44.27
+  Top-1 Accuracy: 38.18%
+  Top-5 Accuracy: 59.51%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L32_H8_emb512_steps15000
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7424
+  Perplexity:     42.20
+  Top-1 Accuracy: 38.40%
+  Top-5 Accuracy: 60.13%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L32_H8_emb768_steps15000
+Architecture: L32_H8_emb768
+------------------------------------------------------------
+  Val Loss:       3.6892
+  Perplexity:     40.01
+  Top-1 Accuracy: 39.26%
+  Top-5 Accuracy: 60.97%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L32_H8_emb768_steps15000
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L64_H8_emb512_steps15000
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7931
+  Perplexity:     44.39
+  Top-1 Accuracy: 38.58%
+  Top-5 Accuracy: 59.85%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L64_H8_emb512_steps15000
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6709
+  Perplexity:     39.29
+  Top-1 Accuracy: 39.74%
+  Top-5 Accuracy: 61.23%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L64_H8_emb768_steps15000
+Architecture: L64_H8_emb768
+------------------------------------------------------------
+  Val Loss:       3.6386
+  Perplexity:     38.04
+  Top-1 Accuracy: 40.32%
+  Top-5 Accuracy: 62.05%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L64_H8_emb768_steps15000
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L96_H8_emb256_steps15000
+Architecture: L96_H8_emb256
+------------------------------------------------------------
+  Val Loss:       4.0386
+  Perplexity:     56.75
+  Top-1 Accuracy: 35.56%
+  Top-5 Accuracy: 56.29%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L96_H8_emb256_steps15000
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L96_H8_emb256_steps15000_skip64-shock0.5-rlr50.0_lres0.5
+Architecture: L96_H8_emb256
+------------------------------------------------------------
+  Val Loss:       3.8693
+  Perplexity:     47.91
+  Top-1 Accuracy: 36.93%
+  Top-5 Accuracy: 58.05%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L96_H8_emb256_steps15000_skip64-shock0.5-rlr50.0_lres0.5
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L96_H8_emb512_steps15000
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7879
+  Perplexity:     44.16
+  Top-1 Accuracy: 38.96%
+  Top-5 Accuracy: 60.34%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L96_H8_emb512_steps15000
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6697
+  Perplexity:     39.24
+  Top-1 Accuracy: 39.92%
+  Top-5 Accuracy: 61.42%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L96_H8_emb768_steps15000
+Architecture: L96_H8_emb768
+------------------------------------------------------------
+  Val Loss:       3.7813
+  Perplexity:     43.87
+  Top-1 Accuracy: 38.71%
+  Top-5 Accuracy: 60.28%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L96_H8_emb768_steps15000
+
+============================================================
+Language Model Evaluation: openwebtext
+Checkpoint: openwebtext_gpt_L64_H8_emb512_steps25000
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.5881
+  Perplexity:     36.17
+  Top-1 Accuracy: 37.77%
+  Top-5 Accuracy: 58.68%
+  Tokens Evaluated: 25,600
+[DONE] openwebtext_gpt_L64_H8_emb512_steps25000
+
+============================================================
+Language Model Evaluation: openwebtext
+Checkpoint: openwebtext_gpt_L64_H8_emb512_steps25000_skip42-shock0.5-rlr50.0_lres0.5
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.5283
+  Perplexity:     34.07
+  Top-1 Accuracy: 38.22%
+  Top-5 Accuracy: 59.01%
+  Tokens Evaluated: 25,600
+[DONE] openwebtext_gpt_L64_H8_emb512_steps25000_skip42-shock0.5-rlr50.0_lres0.5
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 49.70% | Overall F1: 59.27%
+  HasAns (1000): EM: 49.70% | F1: 59.27%
+  Val Loss (all tokens) [LS=0.1]: 6.3113 | Val Loss (ans only) [LS=0.1]: 2.4673  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+L64 LR=1e-5
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103_lr1e-5
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 392 | Skipped (no context): 108
+  Overall EM: 21.17% | Overall F1: 25.77%
+  Val Loss (all tokens) [LS=0.1]: 6.8790 | Val Loss (ans only) [LS=0.1]: 3.6462  (n=392)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103_lr1e-5
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_no-eg_from_wikitext-103_lr1e-5_no_lrm
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 392 | Skipped (no context): 108
+  Overall EM: 25.00% | Overall F1: 31.39%
+  Val Loss (all tokens) [LS=0.1]: 6.4154 | Val Loss (ans only) [LS=0.1]: 3.6069  (n=392)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_no-eg_from_wikitext-103_lr1e-5_no_lrm
+
+Higher LR: L64 LR=5e-5
+Vanilla benefits from the loss based selection mechanism. 
+Graphs show non trivial overfitting after 6-8k steps.
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103_lr5e-5
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 392 | Skipped (no context): 108
+  Overall EM: 30.61% | Overall F1: 35.77%
+  Val Loss (all tokens) [LS=0.1]: 6.9221 | Val Loss (ans only) [LS=0.1]: 3.5766  (n=392)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103_lr5e-5
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_no-eg_from_wikitext-103_lr5e-5_no_lrm
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 392 | Skipped (no context): 108
+  Overall EM: 33.16% | Overall F1: 36.68%
+  Val Loss (all tokens) [LS=0.1]: 6.6896 | Val Loss (ans only) [LS=0.1]: 3.4737  (n=392)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_no-eg_from_wikitext-103_lr5e-5_no_lrm
+
+L96 LR=1e-5
+No detectable overfitting on the graph
+Selection likely takes the last step
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_no-eg_from_wikitext-103
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Scored: 392 | Skipped (no context): 108
+  Overall EM: 28.57% | Overall F1: 34.62%
+  Val Loss (all tokens) [LS=0.1]: 6.4398 | Val Loss (ans only) [LS=0.1]: 3.5668  (n=392)
+[DONE] triviaqa_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_no-eg_from_wikitext-103
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L32_H8_emb512_steps15000_from_wikitext-103
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Overall EM: 36.40% | Overall F1: 46.41%
+  HasAns (1000): EM: 36.40% | F1: 46.41%
+  Val Loss (all tokens) [LS=0.1]: 6.4559 | Val Loss (ans only) [LS=0.1]: 2.8447  (n=1000)
+[DONE] squad1_gpt_L32_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_no-eg_from_wikitext-103
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Overall EM: 42.60% | Overall F1: 52.26%
+  HasAns (1000): EM: 42.60% | F1: 52.26%
+  Val Loss (all tokens) [LS=0.1]: 6.3863 | Val Loss (ans only) [LS=0.1]: 2.6545  (n=1000)
+[DONE] squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_no-eg_from_wikitext-103
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Overall EM: 47.10% | Overall F1: 56.66%
+  HasAns (1000): EM: 47.10% | F1: 56.66%
+  Val Loss (all tokens) [LS=0.1]: 6.5581 | Val Loss (ans only) [LS=0.1]: 2.5187  (n=1000)
+[DONE] squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5_lres0.5_from_wikitext-103
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Overall EM: 46.40% | Overall F1: 56.82%
+  HasAns (1000): EM: 46.40% | F1: 56.82%
+  Val Loss (all tokens) [LS=0.1]: 6.5190 | Val Loss (ans only) [LS=0.1]: 2.5268  (n=1000)
+[DONE] squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5_lres0.5_from_wikitext-103
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_no-eg_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 49.70% | Overall F1: 59.27%
+  HasAns (1000): EM: 49.70% | F1: 59.27%
+  Val Loss (all tokens) [LS=0.1]: 6.3113 | Val Loss (ans only) [LS=0.1]: 2.4673  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_no-eg_from_wikitext-103
+       
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 51.20% | Overall F1: 60.47%
+  HasAns (1000): EM: 51.20% | F1: 60.47%
+  Val Loss (all tokens) [LS=0.1]: 6.3932 | Val Loss (ans only) [LS=0.1]: 2.4364  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 49.40% | Overall F1: 59.17%
+  HasAns (1000): EM: 49.40% | F1: 59.17%
+  Val Loss (all tokens) [LS=0.1]: 6.4212 | Val Loss (ans only) [LS=0.1]: 2.4399  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores_from_wikitext-103
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6709
+  Perplexity:     39.29
+  Top-1 Accuracy: 39.74%
+  Top-5 Accuracy: 61.23%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_emb-gate_dist-1
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6753
+  Perplexity:     39.46
+  Top-1 Accuracy: 39.68%
+  Top-5 Accuracy: 60.95%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_emb-gate_dist-1
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores_emb-gate
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6630
+  Perplexity:     38.98
+  Top-1 Accuracy: 39.67%
+  Top-5 Accuracy: 61.09%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores_emb-gate
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: hotpotqa_gpt_L64_H8_emb512_ctx512_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Overall EM: 46.90% | Overall F1: 60.71%
+  Val Loss (all tokens) [LS=0.1]: 6.2386 | Val Loss (ans only) [LS=0.1]: 2.3355  (n=1000)
+[DONE] hotpotqa_gpt_L64_H8_emb512_ctx512_steps15000_from_wikitext-103
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Overall EM: 50.30% | Overall F1: 63.74%
+  Val Loss (all tokens) [LS=0.1]: 5.8318 | Val Loss (ans only) [LS=0.1]: 2.1863  (n=1000)
+[DONE] hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Overall EM: 52.60% | Overall F1: 66.38%
+  Val Loss (all tokens) [LS=0.1]: 6.1094 | Val Loss (ans only) [LS=0.1]: 2.1581  (n=1000)
+[DONE] hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+
+512 context
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 825 | Skipped (no context): 175
+  Overall EM: 28.48% | Overall F1: 33.51%
+  Val Loss (all tokens) [LS=0.1]: 6.7138 | Val Loss (ans only) [LS=0.1]: 3.4219  (n=825)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 825 | Skipped (no context): 175
+  Overall EM: 32.97% | Overall F1: 37.86%
+  Val Loss (all tokens) [LS=0.1]: 6.2438 | Val Loss (ans only) [LS=0.1]: 3.3391  (n=825)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 825 | Skipped (no context): 175
+  Overall EM: 31.76% | Overall F1: 37.91%
+  Val Loss (all tokens) [LS=0.1]: 6.3139 | Val Loss (ans only) [LS=0.1]: 3.3794  (n=825)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+
+L64, 1024 context
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 825 | Skipped (no context): 175
+  Overall EM: 29.33% | Overall F1: 35.03%
+  Val Loss (all tokens) [LS=0.1]: 6.7852 | Val Loss (ans only) [LS=0.1]: 3.3800  (n=825)
+[DONE] triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 825 | Skipped (no context): 175
+  Overall EM: 34.18% | Overall F1: 38.48%
+  Val Loss (all tokens) [LS=0.1]: 6.3848 | Val Loss (ans only) [LS=0.1]: 3.3170  (n=825)
+[DONE] triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 825 | Skipped (no context): 175
+  Overall EM: 34.67% | Overall F1: 39.58%
+  Val Loss (all tokens) [LS=0.1]: 6.3847 | Val Loss (ans only) [LS=0.1]: 3.3107  (n=825)
+[DONE] triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 825 | Skipped (no context): 175
+  Overall EM: 34.42% | Overall F1: 39.26%
+  Val Loss (all tokens) [LS=0.1]: 6.3847 | Val Loss (ans only) [LS=0.1]: 3.3107  (n=825)
+[DONE] triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+
+Debug why different from TB
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 158 | Skipped (no context): 42
+  Overall EM: 20.89% | Overall F1: 25.87%
+  [DEBUG] Single-canonical F1 (no aliases, matches TB metric): 22.54%
+  Val Loss (all tokens) [LS=0.1]: 6.6700 | Val Loss (ans only) [LS=0.1]: 3.8016  (n=158)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 158 | Skipped (no context): 42
+  Overall EM: 24.05% | Overall F1: 30.09%
+  [DEBUG] Single-canonical F1 (no aliases, matches TB metric): 27.56%
+  Val Loss (all tokens) [LS=0.1]: 6.2101 | Val Loss (ans only) [LS=0.1]: 3.7422  (n=158)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 158 | Skipped (no context): 42
+  Overall EM: 25.32% | Overall F1: 31.24%
+  [DEBUG] Single-canonical F1 (no aliases, matches TB metric): 26.99%
+  Val Loss (all tokens) [LS=0.1]: 6.2858 | Val Loss (ans only) [LS=0.1]: 3.8760  (n=158)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+
+All with evaluate.py now shuffling samples
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 902 | Skipped (no context): 98
+  Overall EM: 26.05% | Overall F1: 32.34%
+  Val Loss (all tokens) [LS=0.1]: 6.7449 | Val Loss (ans only) [LS=0.1]: 3.5807  (n=902)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 902 | Skipped (no context): 98
+  Overall EM: 27.61%  | Overall F1: 33.08%
+  Val Loss (all tokens) [LS=0.1]: 6.2680 | Val Loss (ans only) [LS=0.1]: 3.5135  (n=902)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 902 | Skipped (no context): 98
+  Overall EM: 24.94% | Overall F1: 30.99%
+  Val Loss (all tokens) [LS=0.1]: 6.3394 | Val Loss (ans only) [LS=0.1]: 3.5645  (n=902)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+
+limit=3000
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 2686 | Skipped (no context): 314
+  Overall EM: 25.54% | Overall F1: 31.45%
+  Val Loss (all tokens) [LS=0.1]: 6.7367 | Val Loss (ans only) [LS=0.1]: 3.5897  (n=2685)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 2686 | Skipped (no context): 314
+  Overall EM: 28.29% | Overall F1: 33.82%
+  Val Loss (all tokens) [LS=0.1]: 6.2636 | Val Loss (ans only) [LS=0.1]: 3.5191  (n=2685)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 2686 | Skipped (no context): 314
+  Overall EM: 26.28% | Overall F1: 32.41%
+  Val Loss (all tokens) [LS=0.1]: 6.3313 | Val Loss (ans only) [LS=0.1]: 3.5539  (n=2685)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+
+Context=1024
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 902 | Skipped (no context): 98
+  Overall EM: 28.05% | Overall F1: 33.43%
+  Val Loss (all tokens) [LS=0.1]: 6.7820 | Val Loss (ans only) [LS=0.1]: 3.5627  (n=902)
+[DONE] triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 902 | Skipped (no context): 98
+  Overall EM: 28.05% | Overall F1: 33.58%
+  Val Loss (all tokens) [LS=0.1]: 6.3780 | Val Loss (ans only) [LS=0.1]: 3.4962  (n=902)
+[DONE] triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 902 | Skipped (no context): 98
+  Overall EM: 28.49% | Overall F1: 33.85%
+  Val Loss (all tokens) [LS=0.1]: 6.3801 | Val Loss (ans only) [LS=0.1]: 3.5117  (n=902)
+[DONE] triviaqa_gpt_L64_H8_emb512_ctx1024_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+
+Hotpot
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: hotpotqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Overall EM: 45.70% | Overall F1: 59.66%
+  Val Loss (all tokens) [LS=0.1]: 6.2453 | Val Loss (ans only) [LS=0.1]: 2.3309  (n=1000)
+[DONE] hotpotqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Overall EM: 52.00% | Overall F1: 65.83%
+  Val Loss (all tokens) [LS=0.1]: 6.1136 | Val Loss (ans only) [LS=0.1]: 2.1683  (n=1000)
+[DONE] hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 2000 | Skipped (empty answer/context): 0
+  Overall EM: 52.80% | Overall F1: 66.21%
+  Val Loss (all tokens) [LS=0.1]: 6.1170 | Val Loss (ans only) [LS=0.1]: 2.1308  (n=2000)
+[DONE] hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Overall EM: 48.50% | Overall F1: 62.21%
+  Val Loss (all tokens) [LS=0.1]: 5.8329 | Val Loss (ans only) [LS=0.1]: 2.1769  (n=1000)
+[DONE] hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+
+--no-answerable
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 38.86% | Overall F1: 45.49%
+  Val Loss (all tokens) [LS=0.1]: 6.7855 | Val Loss (ans only) [LS=0.1]: 3.1249  (n=1629)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 43.03% | Overall F1: 49.66%
+  Val Loss (all tokens) [LS=0.1]: 6.3263 | Val Loss (ans only) [LS=0.1]: 3.0430  (n=1629)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 40.52% | Overall F1: 48.03%
+  Val Loss (all tokens) [LS=0.1]: 6.3849 | Val Loss (ans only) [LS=0.1]: 3.0761  (n=1629)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_no-eg_from_wikitext-103
+
+6/17/2026 - L32 pretrain and Squad fine-tune, with emb gates and no 0-1 gate
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L32_H8_emb512_steps15000
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7903
+  Perplexity:     44.27
+  Top-1 Accuracy: 38.18%
+  Top-5 Accuracy: 59.51%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L32_H8_emb512_steps15000
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6916
+  Perplexity:     40.11
+  Top-1 Accuracy: 38.87%
+  Top-5 Accuracy: 60.44%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_gate-0-1
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7094
+  Perplexity:     40.83
+  Top-1 Accuracy: 38.70%
+  Top-5 Accuracy: 60.56%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_gate-0-1
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L32_H8_emb512_steps15000_from_wikitext-103
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Overall EM: 36.50% | Overall F1: 46.40%
+  HasAns (1000): EM: 36.50% | F1: 46.40%
+  Val Loss (all tokens) [LS=0.1]: 6.4559 | Val Loss (ans only) [LS=0.1]: 2.8447  (n=1000)
+[DONE] squad1_gpt_L32_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Overall EM: 48.10% | Overall F1: 57.73%
+  HasAns (1000): EM: 48.10% | F1: 57.73%
+  Val Loss (all tokens) [LS=0.1]: 6.5283 | Val Loss (ans only) [LS=0.1]: 2.5080  (n=1000)
+[DONE] squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_from_wikitext-103_gate-0-1
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Overall EM: 46.80% | Overall F1: 56.54%
+  HasAns (1000): EM: 46.80% | F1: 56.54%
+  Val Loss (all tokens) [LS=0.1]: 6.5581 | Val Loss (ans only) [LS=0.1]: 2.5187  (n=1000)
+[DONE] squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_from_wikitext-103_gate-0-1
+
+6/18/2026 - L96 pretrain and Squad fine-tune, with emb gates and no 0-1 gate
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L96_H8_emb512_steps15000
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7879
+  Perplexity:     44.16
+  Top-1 Accuracy: 38.96%
+  Top-5 Accuracy: 60.34%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L96_H8_emb512_steps15000
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6054
+  Perplexity:     36.80
+  Top-1 Accuracy: 40.07%
+  Top-5 Accuracy: 61.78%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L96_H8_emb512_steps15000_from_wikitext-103
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Overall EM: 40.10% | Overall F1: 50.36%
+  HasAns (1000): EM: 40.10% | F1: 50.36%
+  Val Loss (all tokens) [LS=0.1]: 6.3199 | Val Loss (ans only) [LS=0.1]: 2.7334  (n=1000)
+[DONE] squad1_gpt_L96_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_no-eg_from_wikitext-103
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Overall EM: 48.70% | Overall F1: 59.07%
+  HasAns (1000): EM: 48.70% | F1: 59.07%
+  Val Loss (all tokens) [LS=0.1]: 6.2372 | Val Loss (ans only) [LS=0.1]: 2.4445  (n=1000)
+[DONE] squad1_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_no-eg_from_wikitext-103
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Overall EM: 52.80% | Overall F1: 62.81%
+  HasAns (1000): EM: 52.80% | F1: 62.81%
+  Val Loss (all tokens) [LS=0.1]: 6.4532 | Val Loss (ans only) [LS=0.1]: 2.3477  (n=1000)
+[DONE] squad1_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 38.86% | Overall F1: 45.43%
+  Val Loss (all tokens) [LS=0.1]: 6.7855 | Val Loss (ans only) [LS=0.1]: 3.1249  (n=1629)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 42.17% | Overall F1: 48.96%
+  Val Loss (all tokens) [LS=0.1]: 6.2870 | Val Loss (ans only) [LS=0.1]: 3.0410  (n=1629)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5_lres0.5_from_wikitext-103
+
+============================================================
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 42.23% | Overall F1: 48.87%
+  Val Loss (all tokens) [LS=0.1]: 6.3701 | Val Loss (ans only) [LS=0.1]: 3.0332  (n=1629)
+[DONE] triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+HotpotQA L64, emb-gates architecture, sample shuffling
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: hotpotqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 45.80% | Overall F1: 59.69%
+  Val Loss (all tokens) [LS=0.1]: 6.2453 | Val Loss (ans only) [LS=0.1]: 2.3309  (n=1000)
+[DONE] hotpotqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+
+HotpotQA distractor Evaluation
+Checkpoint: hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 50.60% | Overall F1: 64.05%
+  Val Loss (all tokens) [LS=0.1]: 6.0403 | Val Loss (ans only) [LS=0.1]: 2.1616  (n=1000)
+[DONE] hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+HotpotQA distractor Evaluation
+Checkpoint: hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 50.40% | Overall F1: 63.93%
+  Val Loss (all tokens) [LS=0.1]: 6.0403 | Val Loss (ans only) [LS=0.1]: 2.1616  (n=1000)
+[DONE] hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 41.60% | Overall F1: 52.17%
+  HasAns (1000): EM: 41.60% | F1: 52.17%
+  Val Loss (all tokens) [LS=0.1]: 6.4633 | Val Loss (ans only) [LS=0.1]: 2.7740  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 50.50% | Overall F1: 60.66%
+  HasAns (1000): EM: 50.50% | F1: 60.66%
+  Val Loss (all tokens) [LS=0.1]: 6.3916 | Val Loss (ans only) [LS=0.1]: 2.4318  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+6/23/2026 - TriviaQA L96, D512
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L96_H8_emb512_steps15000_from_wikitext-103
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 30.57% | Overall F1: 37.76%
+  Val Loss (all tokens) [LS=0.1]: 6.8176 | Val Loss (ans only) [LS=0.1]: 3.4856  (n=1629)
+[DONE] triviaqa_gpt_L96_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: triviaqa_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 45.79% | Overall F1: 51.88%
+  Val Loss (all tokens) [LS=0.1]: 6.4352 | Val Loss (ans only) [LS=0.1]: 2.9658  (n=1629)
+[DONE] triviaqa_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+Evaluation timings
+
+================================================================
+[FORWARD TIMING] vanilla | L64 D512 | B=64 T=512 | compile=True
+  Forward: 80.8 ms/pass | 12.38 it/s | 405.7k tok/s
+================================================================
+================================================================
+[FORWARD TIMING] vanilla | L64 D768 | B=64 T=512 | compile=True
+  Forward: 149.7 ms/pass | 6.68 it/s | 218.9k tok/s
+================================================================
+================================================================
+[FORWARD TIMING] gated (skip=42) | L64 D512 | B=64 T=512 | compile=True
+  Forward: 133.0 ms/pass | 7.52 it/s | 246.3k tok/s
+================================================================
+
+Evaluation timings without and with fp8 innov:
+==============================================================================
+  INFERENCE forward | L64 T512 | max_skip=42 | compile=True | bf16=True
+  claim: gated D512 (matches vanilla D768 on F1) should be FASTER at inference
+==============================================================================
+  config              B=64
+------------------------------------------------------------------------------
+  vanilla D512        80.6
+  gated   D512       132.1
+  vanilla D768       150.0
+------------------------------------------------------------------------------
+  SKIP FORWARD OVERHEAD (gated D512 vs vanilla D512, same width):
+    B=64 : +51.5 ms (+64%)
+  DEPLOYMENT CLAIM (gated D512 vs vanilla D768, iso-quality):
+    B=64 : gated 132.1 vs wide 150.0 ms -> gated is 1.14x FASTER
+==============================================================================
+  If gated D512 is consistently faster than vanilla D768 across batches, the deployment
+  story is: wider-model quality at narrower-model inference cost (backward overhead
+  is a training-only cost, absent at inference).
+==============================================================================
+==============================================================================
+  INFERENCE forward | L64 T512 | max_skip=42 | compile=True | bf16=True
+  claim: gated D512 (matches vanilla D768 on F1) should be FASTER at inference
+==============================================================================
+  config              B=64
+------------------------------------------------------------------------------
+  vanilla D512        79.9
+  gated   D512       111.4
+  vanilla D768       149.8
+------------------------------------------------------------------------------
+  SKIP FORWARD OVERHEAD (gated D512 vs vanilla D512, same width):
+    B=64 : +31.5 ms (+39%)
+  DEPLOYMENT CLAIM (gated D512 vs vanilla D768, iso-quality):
+    B=64 : gated 111.4 vs wide 149.8 ms -> gated is 1.34x FASTER
+==============================================================================
+  If gated D512 is consistently faster than vanilla D768 across batches, the deployment
+  story is: wider-model quality at narrower-model inference cost (backward overhead
+  is a training-only cost, absent at inference).
+==============================================================================
+
+Verifying that fp8 does not affect quality:
+
+SKIP_FP8_INNOV=0
+Evaluating SQuAD: 100% 1000/1000 [07:54<00:00,  2.11it/s]
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 50.40% | Overall F1: 60.52%
+  HasAns (1000): EM: 50.40% | F1: 60.52%
+  Val Loss (all tokens) [LS=0.1]: 6.3916 | Val Loss (ans only) [LS=0.1]: 2.4318  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+SKIP_FP8_INNOV=1
+Evaluating SQuAD: 100% 1000/1000 [08:01<00:00,  2.08it/s]
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 50.60% | Overall F1: 60.57%
+  HasAns (1000): EM: 50.60% | F1: 60.57%
+  Val Loss (all tokens) [LS=0.1]: 6.3919 | Val Loss (ans only) [LS=0.1]: 2.4305  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+Memory Bandwidth fp16 vs. fp8
+
+[Step 1] ncu Speed-Of-Light on fused_skip_fwd_layer*  [bf16 sources]  (skip 300, avg 10)
+  $ /usr/local/cuda/bin/ncu --target-processes all -k regex:fused_skip_fwd_layer -s 300 -c 10 --metrics sm__throughput.avg.pct_of_peak_sustained_elapsed,dram__throughput.avg.pct_of_peak_sustained_elapsed,dram__bytes.sum,gpu__time_duration.sum --csv /usr/bin/python3 /content/transformer-graph/evaluate.py squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103 --time-forward --time-batch 64 --time-warmup 20 --time-iters 5 --compile
+
+====================================================================
+[Step 1 verdict: bf16 sources]  Compute (SM):  12.7% peak   Memory (DRAM):  93.9% peak   (avg of 10 launches)
+                  DRAM bytes/launch: 1.57e+09 byte   <- compare bf16 vs --fp8 (should ~halve if fp8 quantizes the reads)
+                  per-launch duration: 1045958.4 (ncu units)
+  => DRAM-BANDWIDTH-BOUND
+     lever: fewer/smaller bytes (fp8/int8) — but the fp8 fwd A/B came back flat, so double-check
+====================================================================
+
+[Step 1] ncu Speed-Of-Light on fused_skip_fwd_layer*  [fp8 sources]  (skip 300, avg 10)
+  $ /usr/local/cuda/bin/ncu --target-processes all -k regex:fused_skip_fwd_layer -s 300 -c 10 --metrics sm__throughput.avg.pct_of_peak_sustained_elapsed,dram__throughput.avg.pct_of_peak_sustained_elapsed,dram__bytes.sum,gpu__time_duration.sum --csv /usr/bin/python3 /content/transformer-graph/evaluate.py squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103 --time-forward --time-batch 64 --time-warmup 20 --time-iters 5 --compile
+
+====================================================================
+[Step 1 verdict: fp8 sources]  Compute (SM):  24.5% peak   Memory (DRAM):  90.7% peak   (avg of 10 launches)
+                  DRAM bytes/launch: 8.74e+08 byte   <- compare bf16 vs --fp8 (should ~halve if fp8 quantizes the reads)
+                  per-launch duration: 603724.8 (ncu units)
+  => DRAM-BANDWIDTH-BOUND
+     lever: fewer/smaller bytes (fp8/int8) — but the fp8 fwd A/B came back flat, so double-check
+====================================================================
+
+================================================================
+[FORWARD TIMING] gated (skip=42) | L64 D512 | B=64 T=512 | compile=True
+  Forward: 132.3 ms/pass | 7.56 it/s | 247.8k tok/s
+================================================================
+
+SKIP_FP8_INNOV=1 
+================================================================
+[FORWARD TIMING] gated (skip=42) | L64 D512 | B=64 T=512 | compile=True
+  Forward: 111.9 ms/pass | 8.93 it/s | 292.7k tok/s
+================================================================
+
+Evaluating SQuAD: 100% 100/100 [00:49<00:00,  2.02it/s]
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 53.00% | Overall F1: 66.55%
+  HasAns (100): EM: 53.00% | F1: 66.55%
+  Val Loss (all tokens) [LS=0.1]: 6.3571 | Val Loss (ans only) [LS=0.1]: 2.2555  (n=100)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+Evaluating SQuAD: 100% 100/100 [00:48<00:00,  2.04it/s]
+SKIP_FP9_INNOV=1
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 52.00% | Overall F1: 66.22%
+  HasAns (100): EM: 52.00% | F1: 66.22%
+  Val Loss (all tokens) [LS=0.1]: 6.3572 | Val Loss (ans only) [LS=0.1]: 2.2515  (n=100)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+fp8 (SKIP_FP8_INNOV=1) vs. fp16 forward speed advantage on a batch size sweep
+
+===== B=1 =====
+bf16:
+  Forward: 11.2 ms/pass | 89.34 it/s | 45.7k tok/s
+fp8:
+  Forward: 11.4 ms/pass | 87.77 it/s | 44.9k tok/s
+===== B=8 =====  
+bf16:
+  Forward: 22.3 ms/pass | 44.89 it/s | 183.9k tok/s
+fp8:
+  Forward: 18.7 ms/pass | 53.35 it/s | 218.5k tok/s
+===== B=32 =====  
+bf16:
+  Forward: 65.6 ms/pass | 15.24 it/s | 249.7k tok/s
+fp8:
+  Forward: 53.5 ms/pass | 18.69 it/s | 306.2k tok/s
+===== B=64 =====  
+bf16:
+  Forward: 132.1 ms/pass | 7.57 it/s | 248.1k tok/s
+fp8:
+  Forward: 112.1 ms/pass | 8.92 it/s | 292.3k tok/s
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 46.90% | Overall F1: 56.93%
+  HasAns (1000): EM: 46.90% | F1: 56.93%
+  Val Loss (all tokens) [LS=0.1]: 6.6942 | Val Loss (ans only) [LS=0.1]: 2.4679  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+  ---------------- Skip Patterns ---------------------
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_hybrid_lres0.5
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6946
+  Perplexity:     40.23
+  Top-1 Accuracy: 39.06%
+  Top-5 Accuracy: 60.72%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_hybrid_lres0.5
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_hybrid_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 46.40% | Overall F1: 56.05%
+  HasAns (1000): EM: 46.40% | F1: 56.05%
+  Val Loss (all tokens) [LS=0.1]: 6.5299 | Val Loss (ans only) [LS=0.1]: 2.5391  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_hybrid_lres0.5_from_wikitext-103
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_custom:2,3,4,5,6,7,8,9,10,13,15,16,17,18,19,36_lres0.5
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6950
+  Perplexity:     40.24
+  Top-1 Accuracy: 39.27%
+  Top-5 Accuracy: 60.86%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_custom:2,3,4,5,6,7,8,9,10,13,15,16,17,18,19,36_lres0.5
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_custom:2,3,4,5,6,7,8,9,10,13,15,16,17,18,19,36_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 48.10% | Overall F1: 57.49%
+  HasAns (1000): EM: 48.10% | F1: 57.49%
+  Val Loss (all tokens) [LS=0.1]: 6.5542 | Val Loss (ans only) [LS=0.1]: 2.4495  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_custom:2,3,4,5,6,7,8,9,10,13,15,16,17,18,19,36_lres0.5_from_wikitext-103
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L64_H8_emb512_steps15000_skip63-shock0.5-rlr50.0_lres0.5
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6523
+  Perplexity:     38.56
+  Top-1 Accuracy: 39.57%
+  Top-5 Accuracy: 61.46%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L64_H8_emb512_steps15000_skip63-shock0.5-rlr50.0_lres0.5
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_skip63-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 51.00% | Overall F1: 61.02%
+  HasAns (1000): EM: 51.00% | F1: 61.02%
+  Val Loss (all tokens) [LS=0.1]: 6.4762 | Val Loss (ans only) [LS=0.1]: 2.4390  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_skip63-shock0.5-rlr50.0_lres0.5_from_wikitext-103
+
+----------------- Reevaluation of the vanilla runs using best.pt rather than latest.pt -----------------
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 41.20% | Overall F1: 51.26%
+  HasAns (1000): EM: 41.20% | F1: 51.26%
+  Val Loss (all tokens) [LS=0.1]: 6.4567 | Val Loss (ans only) [LS=0.1]: 2.7711  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb512_steps15000_from_wikitext-103
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: squad1_gpt_L64_H8_emb768_steps15000_from_wikitext-103
+Architecture: L64_H8_emb768
+------------------------------------------------------------
+  Overall EM: 42.90% | Overall F1: 53.10%
+  HasAns (1000): EM: 42.90% | F1: 53.10%
+  Val Loss (all tokens) [LS=0.1]: 6.3128 | Val Loss (ans only) [LS=0.1]: 2.6524  (n=1000)
+[DONE] squad1_gpt_L64_H8_emb768_steps15000_from_wikitext-103
+
+----------------- Reevaluation of the vanilla runs using latest.pt -----------------
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_from_wikitext-103_finalstep/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 41.70% | Overall F1: 51.93%
+  HasAns (1000): EM: 41.70% | F1: 51.93%
+  Val Loss (all tokens) [LS=0.1]: 6.4633 | Val Loss (ans only) [LS=0.1]: 2.7740  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_from_wikitext-103_finalstep/latest.pt
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb768_steps15000_from_wikitext-103_finalstep/latest.pt
+Architecture: L64_H8_emb768
+------------------------------------------------------------
+  Overall EM: 46.60% | Overall F1: 56.15%
+  HasAns (1000): EM: 46.60% | F1: 56.15%
+  Val Loss (all tokens) [LS=0.1]: 6.4343 | Val Loss (ans only) [LS=0.1]: 2.6956  (n=1000)
+
+----------------- Reevaluation of runs using latest.pt ----------------
+
+===== 5.2 L32 D512 vanilla  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L32_H8_emb512_steps15000_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 03:41:47 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L32_H8_emb512_steps15000_from_wikitext-103/latest.pt
+Architecture: L32_H8_emb512
+  Overall EM: 37.70% | Overall F1: 47.44%
+  HasAns (1000): EM: 37.70% | F1: 47.44%
+  Val Loss (all tokens) [LS=0.1]: 6.4864 | Val Loss (ans only) [LS=0.1]: 2.8378  (n=1000)
+
+===== 5.2 L32 D512 gated  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 03:44:44 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+Architecture: L32_H8_emb512
+  Overall EM: 48.10% | Overall F1: 58.35%
+  HasAns (1000): EM: 48.10% | F1: 58.35%
+  Val Loss (all tokens) [LS=0.1]: 6.5481 | Val Loss (ans only) [LS=0.1]: 2.5309  (n=1000)
+
+===== 5.2 L32 D768 vanilla  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L32_H8_emb768_steps15000_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 03:49:13 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L32_H8_emb768_steps15000_from_wikitext-103/latest.pt
+Architecture: L32_H8_emb768
+  Overall EM: 40.10% | Overall F1: 49.87%
+  HasAns (1000): EM: 40.10% | F1: 49.87%
+  Val Loss (all tokens) [LS=0.1]: 6.4688 | Val Loss (ans only) [LS=0.1]: 2.7510  (n=1000)
+
+===== 5.2 L64 D512 vanilla  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 03:52:06 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Overall EM: 41.90% | Overall F1: 52.17%
+  HasAns (1000): EM: 41.90% | F1: 52.17%
+  Val Loss (all tokens) [LS=0.1]: 6.4609 | Val Loss (ans only) [LS=0.1]: 2.7731  (n=1000)
+
+===== 5.2 L64 D512 gated  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 03:57:11 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Overall EM: 50.70% | Overall F1: 60.34%
+  HasAns (1000): EM: 50.70% | F1: 60.34%
+  Val Loss (all tokens) [LS=0.1]: 6.4004 | Val Loss (ans only) [LS=0.1]: 2.4333  (n=1000)
+
+===== 5.2 L64 D768 vanilla  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb768_steps15000_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 04:06:25 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb768_steps15000_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb768
+  Overall EM: 45.20% | Overall F1: 55.81%
+  HasAns (1000): EM: 45.20% | F1: 55.81%
+  Val Loss (all tokens) [LS=0.1]: 6.4540 | Val Loss (ans only) [LS=0.1]: 2.7041  (n=1000)
+
+===== 5.2 L96 D512 vanilla  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L96_H8_emb512_steps15000_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 04:12:59 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L96_H8_emb512_steps15000_from_wikitext-103/latest.pt
+Architecture: L96_H8_emb512
+  Overall EM: 40.80% | Overall F1: 51.06%
+  HasAns (1000): EM: 40.80% | F1: 51.06%
+  Val Loss (all tokens) [LS=0.1]: 6.3890 | Val Loss (ans only) [LS=0.1]: 2.7371  (n=1000)
+
+===== 5.2 L96 D512 gated  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 04:20:01 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+Architecture: L96_H8_emb512
+  Overall EM: 53.00% | Overall F1: 62.93%
+  HasAns (1000): EM: 53.00% | F1: 62.93%
+  Val Loss (all tokens) [LS=0.1]: 6.5031 | Val Loss (ans only) [LS=0.1]: 2.3678  (n=1000)
+
+===== 5.2 L96 D768 vanilla  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L96_H8_emb768_steps15000_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 04:32:56 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L96_H8_emb768_steps15000_from_wikitext-103/latest.pt
+Architecture: L96_H8_emb768
+  Overall EM: 42.30% | Overall F1: 52.58%
+  HasAns (1000): EM: 42.30% | F1: 52.58%
+  Val Loss (all tokens) [LS=0.1]: 6.3905 | Val Loss (ans only) [LS=0.1]: 2.7559  (n=1000)
+
+===== 5.5 contiguous-21  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 04:41:03 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Overall EM: 48.00% | Overall F1: 57.94%
+  HasAns (1000): EM: 48.00% | F1: 57.94%
+  Val Loss (all tokens) [LS=0.1]: 6.6995 | Val Loss (ans only) [LS=0.1]: 2.4721  (n=1000)
+
+===== 5.5 custom  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_custom:2,3,4,5,6,7,8,9,10,13,15,16,17,18,19,36_lres0.5_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 04:49:57 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_custom:2,3,4,5,6,7,8,9,10,13,15,16,17,18,19,36_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Overall EM: 48.10% | Overall F1: 57.70%
+  HasAns (1000): EM: 48.10% | F1: 57.70%
+  Val Loss (all tokens) [LS=0.1]: 6.5695 | Val Loss (ans only) [LS=0.1]: 2.4758  (n=1000)
+
+===== 5.5 hybrid  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_hybrid_lres0.5_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 04:58:47 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_hybrid_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Overall EM: 46.10% | Overall F1: 55.51%
+  HasAns (1000): EM: 46.10% | F1: 55.51%
+  Val Loss (all tokens) [LS=0.1]: 6.5261 | Val Loss (ans only) [LS=0.1]: 2.5434  (n=1000)
+
+===== 5.5 contiguous-63  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip63-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 05:07:43 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip63-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Overall EM: 50.80% | Overall F1: 60.92%
+  HasAns (1000): EM: 50.80% | F1: 60.92%
+  Val Loss (all tokens) [LS=0.1]: 6.5180 | Val Loss (ans only) [LS=0.1]: 2.4507  (n=1000)
+
+===== 5.5 nores  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 05:17:07 PM UTC 2026
+[ERROR] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores_from_wikitext-103/latest.pt --limit 1000 --label-smoothing 0.1: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores_from_wikitext-103/latest.pt: the model built from this checkpoint's config does not match its weights.
+	size mismatch for layer_gate_weights.0: copying a param with shape torch.Size([1]) from checkpoint, the shape in current model is torch.Size([0]).
+
+===== 6.4 TriviaQA L64 vanilla  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103/latest.pt" --limit 3000 --answerable-only --label-smoothing 0.1
+Sat Sep 19 05:17:47 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 39.04% | Overall F1: 45.58%
+  Val Loss (all tokens) [LS=0.1]: 6.7839 | Val Loss (ans only) [LS=0.1]: 3.1237  (n=1629)
+
+===== 6.4 TriviaQA L64 gated  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt" --limit 3000 --answerable-only --label-smoothing 0.1
+Sat Sep 19 05:25:59 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 42.05% | Overall F1: 48.81%
+  Val Loss (all tokens) [LS=0.1]: 6.3708 | Val Loss (ans only) [LS=0.1]: 3.0343  (n=1629)
+
+===== 6.4 TriviaQA L96 vanilla  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L96_H8_emb512_steps15000_from_wikitext-103/latest.pt" --limit 3000 --answerable-only --label-smoothing 0.1
+Sat Sep 19 05:40:32 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L96_H8_emb512_steps15000_from_wikitext-103/latest.pt
+Architecture: L96_H8_emb512
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 30.76% | Overall F1: 38.10%
+  Val Loss (all tokens) [LS=0.1]: 6.8161 | Val Loss (ans only) [LS=0.1]: 3.4794  (n=1629)
+
+===== 6.4 TriviaQA L96 gated  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt" --limit 3000 --answerable-only --label-smoothing 0.1
+Sat Sep 19 05:52:08 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+Architecture: L96_H8_emb512
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 45.92% | Overall F1: 52.14%
+  Val Loss (all tokens) [LS=0.1]: 6.4352 | Val Loss (ans only) [LS=0.1]: 2.9666  (n=1629)
+
+===== 6.5 HotpotQA vanilla  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 06:13:10 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Val Loss:       4.3536
+  Perplexity:     77.76
+  Top-1 Accuracy: 31.54%
+  Top-5 Accuracy: 52.91%
+  Tokens Evaluated: 249,344
+
+===== 6.5 HotpotQA gated  [final step]
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt" --limit 1000 --label-smoothing 0.1
+Sat Sep 19 06:14:27 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 51.00% | Overall F1: 64.38%
+  Val Loss (all tokens) [LS=0.1]: 6.0562 | Val Loss (ans only) [LS=0.1]: 2.1664  (n=1000)
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103/latest.pt" --dataset hotpotqa --limit 1000 --label-smoothing 0.1
+Sat Sep 19 07:29:21 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb512_steps15000_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 46.00% | Overall F1: 59.84%
+  Val Loss (all tokens) [LS=0.1]: 6.2542 | Val Loss (ans only) [LS=0.1]: 2.3330  (n=1000)
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt" --dataset hotpotqa --limit 1000 --label-smoothing 0.1
+Sat Sep 19 07:34:49 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 51.30% | Overall F1: 64.58%
+  Val Loss (all tokens) [LS=0.1]: 6.0562 | Val Loss (ans only) [LS=0.1]: 2.1664  (n=1000)
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb768_steps15000_from_wikitext-103/latest.pt" --dataset triviaqa --limit 3000 --answerable-only --label-smoothing 0.1
+Sun Sep 20 12:17:14 AM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb768_steps15000_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb768
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 30.51% | Overall F1: 37.52%
+  Val Loss (all tokens) [LS=0.1]: 6.5319 | Val Loss (ans only) [LS=0.1]: 3.4049  (n=1629)
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores/latest.pt" --dataset wikitext-103 --limit 50 -q
+Sun Sep 20 01:07:24 AM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores/latest.pt
+Architecture: L64_H8_emb512
+  Val Loss:       3.6628
+  Perplexity:     38.97
+  Top-1 Accuracy: 39.67%
+  Top-5 Accuracy: 61.14%
+  Tokens Evaluated: 25,600
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores_from_wikitext-103/latest.pt" --dataset squad1 --limit 1000 --label-smoothing 0.1
+Sun Sep 20 01:08:41 AM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Overall EM: 49.40% | Overall F1: 59.24%
+  HasAns (1000): EM: 49.40% | F1: 59.24%
+  Val Loss (all tokens) [LS=0.1]: 6.4287 | Val Loss (ans only) [LS=0.1]: 2.4363  (n=1000)
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-vec-shock0.5-rlr50.0_lres0.5/latest.pt" --dataset wikitext-103 --limit 50 -q
+Tue Sep 22 01:45:21 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-vec-shock0.5-rlr50.0_lres0.5/latest.pt
+Architecture: L64_H8_emb512
+  Val Loss:       3.7126
+  Perplexity:     40.96
+  Top-1 Accuracy: 39.32%
+  Top-5 Accuracy: 61.19%
+  Tokens Evaluated: 25,600
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-vec-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt" --dataset squad1 --limit 1000 --label-smoothing 0.1
+Tue Sep 22 01:46:19 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-vec-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Overall EM: 46.30% | Overall F1: 55.87%
+  HasAns (1000): EM: 46.30% | F1: 55.87%
+  Val Loss (all tokens) [LS=0.1]: 6.4043 | Val Loss (ans only) [LS=0.1]: 2.5246  (n=1000)
+$ python train.py --dataset wikitext-103 --n-layer 64 --n-embd 512 --n-head 8 --max-steps 15000 --n-context 512 --learnable-residual --init-residual-scale 1.0 --gates-lr-multiplier 50.0 --compile --profile
+Wed Sep 23 11:27:55 PM UTC 2026
+$ python train.py --dataset squad1 --from wikitext-103_gpt_L64_H8_emb512_steps15000_lres-rlr50.0 --lr 1e-5 --max-steps 15000 --label-smoothing 0.1 --gates-lr-multiplier 50.0 --compile --profile
+Wed Sep 23 11:30:05 PM UTC 2026
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_lres-rlr50.0/latest.pt" --dataset wikitext-103 --limit 50 -q
+Wed Sep 23 11:32:05 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_lres-rlr50.0/latest.pt
+Architecture: L64_H8_emb512
+  Val Loss:       3.7975
+  Perplexity:     44.59
+  Top-1 Accuracy: 38.82%
+  Top-5 Accuracy: 60.10%
+  Tokens Evaluated: 25,600
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_lres-rlr50.0_from_wikitext-103/latest.pt" --dataset squad1 --limit 1000 --label-smoothing 0.1
+Wed Sep 23 11:32:16 PM UTC 2026
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_lres-rlr50.0_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+  Overall EM: 39.50% | Overall F1: 50.87%
+  HasAns (1000): EM: 39.50% | F1: 50.87%
+  Val Loss (all tokens) [LS=0.1]: 6.4902 | Val Loss (ans only) [LS=0.1]: 2.7504  (n=1000)
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_wemb_lres0.5
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6378
+  Perplexity:     38.01
+  Top-1 Accuracy: 39.53%
+  Top-5 Accuracy: 61.37%
+  Tokens Evaluated: 25,600
+[DONE] wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_wemb_lres0.5
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_wemb_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 48.20% | Overall F1: 58.19%
+  HasAns (1000): EM: 48.20% | F1: 58.19%
+  Val Loss (all tokens) [LS=0.1]: 6.4225 | Val Loss (ans only) [LS=0.1]: 2.4759  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_wemb_lres0.5_from_wikitext-103/latest.pt
+
+------------------ Reach limited Embedding - TriviaQA and HotspotQA ---------------
+
+9/30/26
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_rlemb_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 43.09% | Overall F1: 49.53%
+  Val Loss (all tokens) [LS=0.1]: 6.4866 | Val Loss (ans only) [LS=0.1]: 3.0397  (n=1629)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_rlemb_lres0.5_from_wikitext-103/latest.pt
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_rlemb_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 50.20% | Overall F1: 64.12%
+  Val Loss (all tokens) [LS=0.1]: 6.2017 | Val Loss (ans only) [LS=0.1]: 2.1710  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_rlemb_lres0.5_from_wikitext-103/latest.pt
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 41.38% | Overall F1: 48.75%
+  Val Loss (all tokens) [LS=0.1]: 6.4037 | Val Loss (ans only) [LS=0.1]: 3.0306  (n=1629)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+
+------------------ No Embedding Source ---------------
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_noemb_lres0.5/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6536
+  Perplexity:     38.61
+  Top-1 Accuracy: 39.42%
+  Top-5 Accuracy: 61.36%
+  Tokens Evaluated: 25,600
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_noemb_lres0.5/latest.pt
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_noemb_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 50.10% | Overall F1: 60.41%
+  HasAns (1000): EM: 50.10% | F1: 60.41%
+  Val Loss (all tokens) [LS=0.1]: 6.3060 | Val Loss (ans only) [LS=0.1]: 2.4724  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_noemb_lres0.5_from_wikitext-103/latest.pt
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_noemb_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 42.85% | Overall F1: 49.89%
+  Val Loss (all tokens) [LS=0.1]: 6.4326 | Val Loss (ans only) [LS=0.1]: 3.0310  (n=1629)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_noemb_lres0.5_from_wikitext-103/latest.pt
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_noemb_lres0.5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 49.70% | Overall F1: 63.73%
+  Val Loss (all tokens) [LS=0.1]: 5.9631 | Val Loss (ans only) [LS=0.1]: 2.1788  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_noemb_lres0.5_from_wikitext-103/latest.pt
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_noemb_lres0.5/latest.pt
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7416
+  Perplexity:     42.16
+  Top-1 Accuracy: 38.43%
+  Top-5 Accuracy: 60.14%
+  Tokens Evaluated: 25,600
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_noemb_lres0.5/latest.pt
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_noemb_lres0.5_from_wikitext-103/latest.pt
+Architecture: L32_H8_emb512
+------------------------------------------------------------
+  Overall EM: 43.20% | Overall F1: 52.79%
+  HasAns (1000): EM: 43.20% | F1: 52.79%
+  Val Loss (all tokens) [LS=0.1]: 6.4129 | Val Loss (ans only) [LS=0.1]: 2.6444  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_noemb_lres0.5_from_wikitext-103/latest.pt
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_noemb_lres0.5/latest.pt
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6767
+  Perplexity:     39.51
+  Top-1 Accuracy: 40.04%
+  Top-5 Accuracy: 61.34%
+  Tokens Evaluated: 25,600
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_noemb_lres0.5/latest.pt
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_noemb_lres0.5_from_wikitext-103/latest.pt
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Overall EM: 52.20% | Overall F1: 62.64%
+  HasAns (1000): EM: 52.20% | F1: 62.64%
+  Val Loss (all tokens) [LS=0.1]: 6.3141 | Val Loss (ans only) [LS=0.1]: 2.4452  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_noemb_lres0.5_from_wikitext-103/latest.pt
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_noemb_lres0.5_from_wikitext-103/latest.pt
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 44.38% | Overall F1: 50.82%
+  Val Loss (all tokens) [LS=0.1]: 6.3813 | Val Loss (ans only) [LS=0.1]: 2.9839  (n=1629)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_noemb_lres0.5_from_wikitext-103/latest.pt
+
+---------------------- No residuals ------------------------
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores/latest.pt" --dataset wikitext-103 --limit 50 -q
+Fri Oct  2 04:46:09 PM UTC 2026
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6557
+  Perplexity:     38.70
+  Top-1 Accuracy: 39.72%
+  Top-5 Accuracy: 61.29%
+  Tokens Evaluated: 25,600
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores/latest.pt
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores_from_wikitext-103/latest.pt" --dataset squad1 --limit 1000 --label-smoothing 0.1
+Fri Oct  2 04:46:38 PM UTC 2026
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 49.30% | Overall F1: 59.44%
+  HasAns (1000): EM: 49.30% | F1: 59.44%
+  Val Loss (all tokens) [LS=0.1]: 6.4851 | Val Loss (ans only) [LS=0.1]: 2.4677  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_nores_from_wikitext-103/latest.pt
+
+------------------- Different seeds ------------------------
+
+===== python train.py --dataset wikitext-103 --n-layer 64 --n-embd 512 --n-head 8 --max-steps 15000 --n-context 512 --seed 2 --compile --profile
+Fri Oct  2 01:22:25 AM UTC 2026
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_seed2/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7967
+  Perplexity:     44.55
+  Top-1 Accuracy: 38.56%
+  Top-5 Accuracy: 59.93%
+  Tokens Evaluated: 25,600
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_seed2/latest.pt
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_seed2_from_wikitext-103/latest.pt" --dataset squad1 --limit 1000 --label-smoothing 0.1
+Fri Oct  2 04:26:13 AM UTC 2026
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_seed2_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 38.30% | Overall F1: 48.28%
+  HasAns (1000): EM: 38.30% | F1: 48.28%
+  Val Loss (all tokens) [LS=0.1]: 6.3492 | Val Loss (ans only) [LS=0.1]: 2.7842  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_seed2_from_wikitext-103/latest.pt
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed2/latest.pt" --dataset wikitext-103 --limit 50 -q
+Fri Oct  2 10:19:01 AM UTC 2026
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed2/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7281
+  Perplexity:     41.60
+  Top-1 Accuracy: 39.09%
+  Top-5 Accuracy: 60.64%
+  Tokens Evaluated: 25,600
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed2/latest.pt
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed2_from_wikitext-103/latest.pt" --dataset squad1 --limit 1000 --label-smoothing 0.1
+Fri Oct  2 10:19:15 AM UTC 2026
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed2_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 44.40% | Overall F1: 53.55%
+  HasAns (1000): EM: 44.40% | F1: 53.55%
+  Val Loss (all tokens) [LS=0.1]: 6.3255 | Val Loss (ans only) [LS=0.1]: 2.5256  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed2_from_wikitext-103/latest.pt
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_seed3/latest.pt" --dataset wikitext-103 --limit 50 -q
+Fri Oct  2 02:13:11 PM UTC 2026
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_seed3/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7499
+  Perplexity:     42.52
+  Top-1 Accuracy: 38.89%
+  Top-5 Accuracy: 60.05%
+  Tokens Evaluated: 25,600
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_seed3/latest.pt
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_seed3_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 39.10% | Overall F1: 50.51%
+  HasAns (1000): EM: 39.10% | F1: 50.51%
+  Val Loss (all tokens) [LS=0.1]: 6.4199 | Val Loss (ans only) [LS=0.1]: 2.7901  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_seed3_from_wikitext-103/latest.pt
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed3/latest.pt" --dataset wikitext-103 --limit 50 -q
+Fri Oct  2 07:25:03 PM UTC 2026
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed3/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6507
+  Perplexity:     38.50
+  Top-1 Accuracy: 39.71%
+  Top-5 Accuracy: 61.18%
+  Tokens Evaluated: 25,600
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed3/latest.pt
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed3_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 50.30% | Overall F1: 61.12%
+  HasAns (1000): EM: 50.30% | F1: 61.12%
+  Val Loss (all tokens) [LS=0.1]: 6.3987 | Val Loss (ans only) [LS=0.1]: 2.4409  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed3_from_wikitext-103/latest.pt
+
+------------------ Seeds 4 and 5 (evaluation blocks; full logs trimmed 2026-10-03) ---------------
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_seed4/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7646
+  Perplexity:     43.15
+  Top-1 Accuracy: 38.63%
+  Top-5 Accuracy: 60.21%
+  Tokens Evaluated: 25,600
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_seed4/latest.pt
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_seed4_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 42.60% | Overall F1: 52.81%
+  HasAns (1000): EM: 42.60% | F1: 52.81%
+  Val Loss (all tokens) [LS=0.1]: 6.3230 | Val Loss (ans only) [LS=0.1]: 2.7519  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_seed4_from_wikitext-103/latest.pt
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed4/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7333
+  Perplexity:     41.82
+  Top-1 Accuracy: 39.27%
+  Top-5 Accuracy: 61.07%
+  Tokens Evaluated: 25,600
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed4/latest.pt
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed4_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 48.30% | Overall F1: 57.31%
+  HasAns (1000): EM: 48.30% | F1: 57.31%
+  Val Loss (all tokens) [LS=0.1]: 6.4384 | Val Loss (ans only) [LS=0.1]: 2.4293  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed4_from_wikitext-103/latest.pt
+
+============================================================
+Language Model Evaluation: wikitext-103
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_seed5/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7365
+  Perplexity:     41.95
+  Top-1 Accuracy: 38.80%
+  Top-5 Accuracy: 60.41%
+  Tokens Evaluated: 25,600
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_seed5/latest.pt
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_seed5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 38.50% | Overall F1: 48.42%
+  HasAns (1000): EM: 38.50% | F1: 48.42%
+  Val Loss (all tokens) [LS=0.1]: 6.4305 | Val Loss (ans only) [LS=0.1]: 2.8078  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_seed5_from_wikitext-103/latest.pt
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed5_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 50.50% | Overall F1: 60.38%
+  HasAns (1000): EM: 50.50% | F1: 60.38%
+  Val Loss (all tokens) [LS=0.1]: 6.4094 | Val Loss (ans only) [LS=0.1]: 2.4438  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_seed5_from_wikitext-103/latest.pt
+
+------------- Hidden State vs. Innovation 
+
+------------------ Routing states instead of innovations: first attempt, both arms diverged (2026-10-03; full logs trimmed) ---------------
+# Pre-train: val_loss nan at every eval from step 500 to 15000; train loss spiked at step ~1300 and sat near 7.55 for the rest of the run.
+$ python train.py --dataset wikitext-103 --n-layer 64 --n-embd 512 --n-head 8 --max-steps 15000 --n-context 512 --max-skip 42 --gate-type scalar --shock-init 0.5 --learnable-residual --init-residual-scale 0.5 --gates-lr-multiplier 50.0 --route-states --compile --profile
+Sat Oct  3 12:30:20 AM UTC 2026
+Applied router_lr_multiplier=50.0 and weight_decay=0.0 to 130 gate parameters.
+Checkpoints will be saved to: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_states_lres0.5
+[Step 401 Profile] Loss: 6.6007 | Fetch: 0.6ms | Trans: 0.2ms | Fwd: 140.6ms | Bwd: 332.8ms | Opt: 19.3ms
+step 500 val_loss nan
+[Step 1301 Profile] Loss: 9.4202 | Fetch: 0.6ms | Trans: 0.2ms | Fwd: 141.1ms | Bwd: 331.6ms | Opt: 20.3ms
+[Step 1501 Profile] Loss: 7.5206 | Fetch: 0.7ms | Trans: 0.3ms | Fwd: 141.8ms | Bwd: 330.8ms | Opt: 21.1ms
+train: 100%|██████████| 15000/15000 [2:17:00<00:00,  1.82it/s, loss=7.5567]
+step 15000 val_loss nan
+Training complete.
+# Fine-tune: Loss stuck at ln(50257) = 10.83 by step 400; NaN probabilities in generate() at the step-500 eval killed both runs.
+$ python train.py --dataset squad1 --from wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_states_lres0.5 --lr 1e-5 --max-steps 15000 --label-smoothing 0.1 --gates-lr-multiplier 50.0 --compile --profile
+[Step 401 Profile] Loss: 10.8650 | Fetch: 0.7ms | Trans: 0.2ms | Fwd: 141.3ms | Bwd: 330.9ms | Opt: 21.4ms
+/pytorch/aten/src/ATen/native/cuda/TensorCompare.cu:109: _assert_async_cuda_kernel: block: [0,0,0], thread: [0,0,0] Assertion `probability tensor contains either `inf`, `nan` or element < 0` failed.
+torch.AcceleratorError: CUDA error: device-side assert triggered
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_states_lres0.5/latest.pt" --dataset wikitext-103 --limit 50 -q
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_states_lres0.5/latest.pt
+  Val Loss:       nan
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_states_lres0.5_from_wikitext-103/latest.pt" --dataset squad1 --limit 1000 --label-smoothi
+[SKIP] Checkpoint not found: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_states_lres0.5_from_wikitext-103/latest.pt
+$ python train.py --dataset wikitext-103 --n-layer 64 --n-embd 512 --n-head 8 --max-steps 15000 --n-context 512 --max-skip 42 --gate-type scalar --shock-init 0.5 --learnable-residual --init-residual-scale 0.5 --gates-lr-
+[Step 401 Profile] Loss: 6.5521 | Fetch: 0.6ms | Trans: 0.2ms | Fwd: 138.4ms | Bwd: 328.3ms | Opt: 19.1ms
+$ python train.py --dataset squad1 --from wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_noemb_states_lres0.5 --lr 1e-5 --max-steps 15000 --label-smoothing 0.1 --gates-lr-multiplier 50.0 --compile --pr
+[Step 401 Profile] Loss: 10.8776 | Fetch: 0.7ms | Trans: 0.2ms | Fwd: 139.6ms | Bwd: 326.0ms | Opt: 18.8ms
+/pytorch/aten/src/ATen/native/cuda/TensorCompare.cu:109: _assert_async_cuda_kernel: block: [0,0,0], thread: [0,0,0] Assertion `probability tensor contains either `inf`, `nan` or element < 0` failed.
+torch.AcceleratorError: CUDA error: device-side assert triggered
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_noemb_states_lres0.5/latest.pt" --dataset wikitext-103 --limit 50 -q
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_noemb_states_lres0.5/latest.pt
+  Val Loss:       nan
+$ python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_noemb_states_lres0.5_from_wikitext-103/latest.pt" --dataset squad1 --limit 1000 --label-s
+[SKIP] Checkpoint not found: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_noemb_states_lres0.5_from_wikitext-103/latest.pt
+
+------------------- OpenWebTest pre-train ---------------------------
+
+------------------ OpenWebText corpus control: gated trunk, SQuAD and TriviaQA fine-tunes (2026-10-11; full logs trimmed) ---------------
+
+============================================================
+Language Model Evaluation: openwebtext
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/openwebtext_gpt_L64_H8_emb512_steps15000/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.7286
+  Perplexity:     41.62
+  Top-1 Accuracy: 36.09%
+  Top-5 Accuracy: 56.88%
+  Tokens Evaluated: 25,600
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/openwebtext_gpt_L64_H8_emb512_steps15000/latest.pt
+
+============================================================
+Language Model Evaluation: openwebtext
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/openwebtext_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Val Loss:       3.6299
+  Perplexity:     37.71
+  Top-1 Accuracy: 37.04%
+  Top-5 Accuracy: 57.98%
+  Tokens Evaluated: 25,600
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/openwebtext_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5/latest.pt
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_openwebtext/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 55.00% | Overall F1: 64.14%
+  HasAns (1000): EM: 55.00% | F1: 64.14%
+  Val Loss (all tokens) [LS=0.1]: 5.7135 | Val Loss (ans only) [LS=0.1]: 2.3553  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_openwebtext/latest.pt
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_from_openwebtext/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 25.91% | Overall F1: 33.19%
+  Val Loss (all tokens) [LS=0.1]: 5.8029 | Val Loss (ans only) [LS=0.1]: 3.5656  (n=1629)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_from_openwebtext/latest.pt
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_openwebtext/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 43.34% | Overall F1: 49.93%
+  Val Loss (all tokens) [LS=0.1]: 5.6120 | Val Loss (ans only) [LS=0.1]: 2.9343  (n=1629)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5_from_openwebtext/latest.pt
+
+------------------ vanilla SQuAD fine-tune from OpenWebText (2026-10-12; training log trimmed to launch and final step) ---------------
+
+============================================================
+SQuAD v1.1 Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_from_openwebtext/latest.pt
+Architecture: L64_H8_emb512
+------------------------------------------------------------
+  Overall EM: 44.70% | Overall F1: 55.18%
+  HasAns (1000): EM: 44.70% | F1: 55.18%
+  Val Loss (all tokens) [LS=0.1]: 5.7148 | Val Loss (ans only) [LS=0.1]: 2.7439  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/squad1_gpt_L64_H8_emb512_steps15000_from_openwebtext/latest.pt
+
+----------------------- HotpotQA --------------------------------
+
+------------------ vanilla L64 D=768 hotpotqa fine-tune (2026-10-13; training log trimmed to launch and final step) ---------------
+===== python train.py --dataset hotpotqa --from wikitext-103_gpt_L64_H8_emb768_steps15000 --lr 1e-5 --max-steps 15000 --label-smoothing 0.1 --eval-interval 1000 --compile --profile --fused-ce
+step 15000 val_loss 2.2763
+  [Metrics] EM: 50.0% | F1: 62.1%
+------------------ vanilla L96 D=512 hotpotqa fine-tune (2026-10-13; training log trimmed to launch and final step) ---------------
+===== python train.py --dataset hotpotqa --from wikitext-103_gpt_L96_H8_emb512_steps15000 --lr 1e-5 --max-steps 15000 --label-smoothing 0.1 --eval-interval 1000 --compile --profile
+step 15000 val_loss 2.2974
+  [Metrics] EM: 46.0% | F1: 59.2%
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb768_steps15000_from_wikitext-103/latest.pt" --dataset hotpotqa --limit 1000 --label-smoothing 0.1
+Tue Oct 13 07:17:21 AM UTC 2026
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb768_steps15000_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb768
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 47.70% | Overall F1: 62.04%
+  Val Loss (all tokens) [LS=0.1]: 6.1067 | Val Loss (ans only) [LS=0.1]: 2.3504  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb768_steps15000_from_wikitext-103/latest.pt
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L96_H8_emb512_steps15000_from_wikitext-103/latest.pt" --dataset hotpotqa --limit 1000 --label-smoothing 0.1
+Tue Oct 13 07:24:40 AM UTC 2026
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L96_H8_emb512_steps15000_from_wikitext-103/latest.pt
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 45.40% | Overall F1: 59.95%
+  Val Loss (all tokens) [LS=0.1]: 6.1666 | Val Loss (ans only) [LS=0.1]: 2.3561  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L96_H8_emb512_steps15000_from_wikitext-103/latest.pt
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb768_steps15000_from_wikitext-103/latest.pt" --dataset hotpotqa --limit 1000 --label-smoothing 0.1
+Wed Oct 14 03:06:07 PM UTC 2026
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb768_steps15000_from_wikitext-103/latest.pt
+Architecture: L64_H8_emb768
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 47.80% | Overall F1: 62.11%
+  Val Loss (all tokens) [LS=0.1]: 6.1067 | Val Loss (ans only) [LS=0.1]: 2.3504  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L64_H8_emb768_steps15000_from_wikitext-103/latest.pt
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L96_H8_emb512_steps15000_from_wikitext-103/latest.pt" --dataset hotpotqa --limit 1000 --label-smoothing 0.1
+Wed Oct 14 03:12:08 PM UTC 2026
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L96_H8_emb512_steps15000_from_wikitext-103/latest.pt
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 45.50% | Overall F1: 60.20%
+  Val Loss (all tokens) [LS=0.1]: 6.1666 | Val Loss (ans only) [LS=0.1]: 2.3561  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L96_H8_emb512_steps15000_from_wikitext-103/latest.pt
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt" --dataset hotpotqa --limit 1000 --label-smoothing 0.1
+Wed Oct 14 03:19:44 PM UTC 2026
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+Architecture: L96_H8_emb512
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 51.50% | Overall F1: 65.21%
+  Val Loss (all tokens) [LS=0.1]: 6.0388 | Val Loss (ans only) [LS=0.1]: 2.1810  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L96_H8_emb512_steps15000_skip64-shock0.5-rlr50.0_lres0.5_from_wikitext-103/latest.pt
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L96_H8_emb768_steps15000_from_wikitext-103/latest.pt" --dataset hotpotqa --limit 1000 --label-smoothing 0.1
+Wed Oct 14 03:33:31 PM UTC 2026
+
+============================================================
+HotpotQA distractor Evaluation
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L96_H8_emb768_steps15000_from_wikitext-103/latest.pt
+Architecture: L96_H8_emb768
+------------------------------------------------------------
+  Scored: 1000 | Skipped (empty answer/context): 0
+  Answer in truncated context: 962/1000 (96.2%)
+  Overall EM: 46.50% | Overall F1: 59.93%
+  Val Loss (all tokens) [LS=0.1]: 6.2131 | Val Loss (ans only) [LS=0.1]: 2.3770  (n=1000)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/hotpotqa_gpt_L96_H8_emb768_steps15000_from_wikitext-103/latest.pt
+
+------------------ vanilla L96 D=768 triviaqa fine-tune (2026-10-14; training log trimmed to launch and final step) ---------------
+===== python train.py --dataset triviaqa --from wikitext-103_gpt_L96_H8_emb768_steps15000 --lr 1e-5 --max-steps 15000 --label-smoothing 0.1 --eval-interval 1000 --eval-samples 300 --eval-answerable-only --compile --profile --fused-ce --batch-size 32 --grad-accum-steps 2
+step 15000 val_loss 3.3938
+  [Metrics] EM: 47.6% | F1: 53.7%
+
+===== python evaluate.py "/content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L96_H8_emb768_steps15000_from_wikitext-103/latest.pt" --dataset triviaqa --limit 3000 --answerable-only --label-smoothing 0.1
+Wed Oct 14 11:19:43 PM UTC 2026
+
+============================================================
+TriviaQA rc Evaluation (max F1/EM over all aliases)
+Checkpoint: /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L96_H8_emb768_steps15000_from_wikitext-103/latest.pt
+Architecture: L96_H8_emb768
+------------------------------------------------------------
+  Scored: 1629 | Skipped (no context): 314
+  Overall EM: 43.28% | Overall F1: 49.15%
+  Val Loss (all tokens) [LS=0.1]: 6.6339 | Val Loss (ans only) [LS=0.1]: 3.0024  (n=1629)
+[DONE] /content/drive/MyDrive/transformer_graph_outputs/triviaqa_gpt_L96_H8_emb768_steps15000_from_wikitext-103/latest.pt

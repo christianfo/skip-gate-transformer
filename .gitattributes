@@ -1,0 +1,13 @@
+# Normalize line endings to LF for all text files, regardless of the committer's OS/editor.
+# Without this, editing on Windows via tools that write native line endings (e.g. Python's
+# io.open(path, "w") without newline="") can silently flip a whole file from LF to CRLF on
+# save — invisible in `git show` (which normalizes output) but a full-file rewrite in the
+# stored blob and in `git diff`/PR review. Bit us once (see git log); this prevents a repeat.
+* text=auto eol=lf
+
+# Notebooks are JSON; treat as text so they still normalize (avoids stray CR bytes inside
+# string values on Windows checkouts), but diffs remain effectively opaque either way.
+*.ipynb text eol=lf
+
+# Windows-native scripts, if any ever get added, should keep CRLF.
+*.bat text eol=crlf

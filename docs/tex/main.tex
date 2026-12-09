@@ -1,0 +1,48 @@
+% The paper's LaTeX wrapper. The body (paper_body.tex) and the bibliography (refs.bib)
+% are generated from docs/paper.md by build_paper.py; edit the markdown, then rebuild.
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,multirow,array}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage{textcomp}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage[capitalise,noabbrev]{cleveref}
+
+\graphicspath{{../figures/}{figures/}}
+\setcounter{secnumdepth}{3}
+\setlength{\parskip}{0.4em}
+\setlength{\emergencystretch}{2em}   % lets long monospace paths break a line instead of overflowing it
+\captionsetup{font=small,labelfont=bf}
+\renewcommand{\bibfont}{\small}
+\setlength{\bibsep}{3pt}
+
+% Section references read "§5.2", as in the markdown; figures read "Figure 1".
+\crefformat{section}{\S#2#1#3}
+\crefformat{subsection}{\S#2#1#3}
+\crefformat{subsubsection}{\S#2#1#3}
+\Crefformat{section}{\S#2#1#3}
+\Crefformat{subsection}{\S#2#1#3}
+\Crefformat{subsubsection}{\S#2#1#3}
+\crefformat{appendix}{Appendix~#2#1#3}
+\Crefformat{appendix}{Appendix~#2#1#3}
+
+% pandoc emits this for tight lists
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+% a table wider than the text column is scaled down to fit; narrower ones are left alone
+\newcommand{\fitwidth}[1]{\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{#1}}
+% a legend no wider than its figure or table: typeset the object in a box, then give the caption that box's width
+\newsavebox{\objbox}
+\newcommand{\objcaption}[1]{\sbox{\objbox}{#1}\usebox{\objbox}\captionsetup{width=\wd\objbox}}
+
+\begin{document}
+\input{paper_body.tex}
+\end{document}
