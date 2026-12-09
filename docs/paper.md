@@ -1,6 +1,6 @@
 # Gated Skip Connections Substitute for Width in Deep Transformers
 
-> Code: https://github.com/christianfo/transformer-graph, with `README.md` for setup. All numbers: `docs/eval_results.md` in the same repository.
+> Code: https://github.com/christianfo/skip-gate-transformer, with `README.md` for setup. All numbers: `docs/eval_results.md` in the same repository.
 
 ---
 
@@ -438,7 +438,7 @@ those layers in full, one partially and one not at all, and their F1 orders the 
 57.31, 53.55). We keep the unlimited form.
 
 ### 5.6 Cost decomposition
-Parameter savings matter only if they lower real cost, not just parameter count. They do so most clearly at deployment, the regime that matters for a model trained once and served many times, so we lead with inference. All timings are at $L{=}64$, batch 64, context 512, compile mode, on an NVIDIA RTX PRO 6000 Blackwell GPU (188 SMs, 96 GB GDDR7); see the [repository](https://github.com/christianfo/transformer-graph) for setup.
+Parameter savings matter only if they lower real cost, not just parameter count. They do so most clearly at deployment, the regime that matters for a model trained once and served many times, so we lead with inference. All timings are at $L{=}64$, batch 64, context 512, compile mode, on an NVIDIA RTX PRO 6000 Blackwell GPU (188 SMs, 96 GB GDDR7); see the [repository](https://github.com/christianfo/skip-gate-transformer) for setup.
 
 **Inference.** Gated $D{=}512$ matches vanilla $D{=}768$ on SQuAD F1 (§5.2) with 54% fewer parameters (227.8 M against 492.6 M) and about half the weight memory (0.46 against 0.99 GB in bf16), and it also serves faster:
 
@@ -716,7 +716,7 @@ larger pre-training corpora is left to future work.
 
 ## 7. Implementation
 
-Code, run configurations and the evaluation protocol are at https://github.com/christianfo/transformer-graph; its `README.md` covers setup and the commands behind every table. The skip aggregation runs as a `torch.library` custom op whose forward and backward are Triton kernels, so both are opaque to `torch.compile`. The forward issues one launch per layer that iterates over that layer's sources through an array of source pointers, so the launch count grows with $L$ rather than with the number of edges. The kernels operate on the flattened token pool of shape $(B \cdot T, C)$ and return $(B, T, C)$, so that autograd hands back a gradient of matching shape. At inference the cached innovations are stored in fp8 (e4m3) and read by the same kernel (§5.6). Without a GPU the model falls back to a PyTorch loop over sources, exact but slow, which the CPU tests use. Gate values and residual scalars are logged to TensorBoard per edge, and the figures in this paper are rendered from `docs/eval_results.md` and from the checkpoints by the scripts in `docs/figures/` and `tools/`.
+Code, run configurations and the evaluation protocol are at https://github.com/christianfo/skip-gate-transformer; its `README.md` covers setup and the commands behind every table. The skip aggregation runs as a `torch.library` custom op whose forward and backward are Triton kernels, so both are opaque to `torch.compile`. The forward issues one launch per layer that iterates over that layer's sources through an array of source pointers, so the launch count grows with $L$ rather than with the number of edges. The kernels operate on the flattened token pool of shape $(B \cdot T, C)$ and return $(B, T, C)$, so that autograd hands back a gradient of matching shape. At inference the cached innovations are stored in fp8 (e4m3) and read by the same kernel (§5.6). Without a GPU the model falls back to a PyTorch loop over sources, exact but slow, which the CPU tests use. Gate values and residual scalars are logged to TensorBoard per edge, and the figures in this paper are rendered from `docs/eval_results.md` and from the checkpoints by the scripts in `docs/figures/` and `tools/`.
 
 ## Appendix A. Training cost profile
 The training-step measurements behind §5.6: $L{=}64$, batch 64, context 512, compile mode, on the same GPU, every row a full compiled training step averaged over 200 profiled steps.

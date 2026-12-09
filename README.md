@@ -147,6 +147,6 @@ To cite the paper:
   title  = {Gated Skip Connections Substitute for Width in Deep Transformers},
   author = {Christian Fortini},
   year   = {2026},
-  url    = {https://github.com/christianfo/transformer-graph}
+  url    = {https://github.com/christianfo/skip-gate-transformer}
 }
 ```

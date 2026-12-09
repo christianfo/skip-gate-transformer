@@ -15,7 +15,7 @@ Inside the trained models, the gates take over from the residual stream. The per
 
 \noindent \textbf{Statement on how this work was produced.} This paper is the work of a single author with substantial assistance from Claude (Anthropic). The model wrote most of the code, the analysis scripts and the prose, under the author's direction. The research questions, the architecture and design decisions, the choice of experiments, the review of every code change and every result, and the claims made here are the author's, who takes responsibility for them. Everything reported can be reproduced from the public repository.
 
-\noindent Code: \url{https://github.com/christianfo/transformer-graph}, with \texttt{README.md} for setup. All numbers: \texttt{docs/eval\_results.md} in the same repository.
+\noindent Code: \url{https://github.com/christianfo/skip-gate-transformer}, with \texttt{README.md} for setup. All numbers: \texttt{docs/eval\_results.md} in the same repository.
 
 \section{Introduction}\label{sec:1}
 
@@ -365,7 +365,7 @@ The embedding route is not part of the skip pattern: every layer from the second
 
 \subsection{Cost decomposition}\label{sec:5.6}
 
-Parameter savings matter only if they lower real cost, not just parameter count. They do so most clearly at deployment, the regime that matters for a model trained once and served many times, so we lead with inference. All timings are at \(L{=}64\), batch 64, context 512, compile mode, on an NVIDIA RTX PRO 6000 Blackwell GPU (188 SMs, 96 GB GDDR7); see the \href{https://github.com/christianfo/transformer-graph}{repository} for setup.
+Parameter savings matter only if they lower real cost, not just parameter count. They do so most clearly at deployment, the regime that matters for a model trained once and served many times, so we lead with inference. All timings are at \(L{=}64\), batch 64, context 512, compile mode, on an NVIDIA RTX PRO 6000 Blackwell GPU (188 SMs, 96 GB GDDR7); see the \href{https://github.com/christianfo/skip-gate-transformer}{repository} for setup.
 
 \textbf{Inference.} Gated \(D{=}512\) matches vanilla \(D{=}768\) on SQuAD F1 (\Cref{sec:5.2}) with 54\% fewer parameters (227.8 M against 492.6 M) and about half the weight memory (0.46 against 0.99 GB in bf16), and it also serves faster:
 
@@ -544,8 +544,8 @@ In short, we do not test at compute-optimal scale. Within the regime studied her
 
 \section{Implementation}\label{sec:7}
 
-Code, run configurations and the evaluation protocol are at \url{https://github.com/christianfo/transformer-graph}; its \texttt{README.md} covers setup and the commands behind every table. The skip aggregation runs as a \texttt{torch.library} custom op whose forward and backward are Triton kernels, so both are opaque to \texttt{torch.compile}. The forward issues one launch per layer that iterates over that layer's sources through an array of source pointers, so the launch count grows with \(L\) rather than with the number of edges. The kernels operate on the flattened token pool of shape \((B \cdot T, C)\) and return \((B, T, C)\), so that autograd hands back a gradient of matching shape. At inference the cached innovations are stored in fp8 (e4m3) and read by the same kernel (\Cref{sec:5.6}). Without a GPU the model falls back to a PyTorch loop over sources, exact but slow, which the CPU tests use. Gate values and residual scalars are logged to TensorBoard per edge, and the figures in
-this paper are rendered from \texttt{docs/eval\_results.md} and from the checkpoints by the scripts in \texttt{docs/figures/} and \texttt{tools/}.
+Code, run configurations and the evaluation protocol are at \url{https://github.com/christianfo/skip-gate-transformer}; its \texttt{README.md} covers setup and the commands behind every table. The skip aggregation runs as a \texttt{torch.library} custom op whose forward and backward are Triton kernels, so both are opaque to \texttt{torch.compile}. The forward issues one launch per layer that iterates over that layer's sources through an array of source pointers, so the launch count grows with \(L\) rather than with the number of edges. The kernels operate on the flattened token pool of shape \((B \cdot T, C)\) and return \((B, T, C)\), so that autograd hands back a gradient of matching shape. At inference the cached innovations are stored in fp8 (e4m3) and read by the same kernel (\Cref{sec:5.6}). Without a GPU the model falls back to a PyTorch loop over sources, exact but slow, which the CPU tests use. Gate values and residual scalars are logged to TensorBoard per edge, and the
+figures in this paper are rendered from \texttt{docs/eval\_results.md} and from the checkpoints by the scripts in \texttt{docs/figures/} and \texttt{tools/}.
 
 \appendix
 
