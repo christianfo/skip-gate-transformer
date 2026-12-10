@@ -1,4 +1,4 @@
-# Transformer Graph
+# Skip-Gate Transformer
 
 Skip-gate routing for deep transformers: a learned scalar per layer-to-layer connection lets a narrow model match and beat a 50% wider one. This repository holds the model, the training and evaluation scripts, the Triton kernel, every run's configuration, and the paper.
 

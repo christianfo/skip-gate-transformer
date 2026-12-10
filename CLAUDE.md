@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Project and workflow rules for the **transformer-graph** skip-gate transformer research project.
+Project and workflow rules for the **skip-gate-transformer** research project.
 
 ---
 
