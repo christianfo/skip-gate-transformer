@@ -91,7 +91,7 @@ The skip connections form a directed acyclic graph over layer innovations rather
 
 \begin{figure}[H]
 \centering
-\objcaption{\includegraphics[width=\linewidth]{Transformer-Graph-Architecture.pdf}}
+\objcaption{\includegraphics[width=\linewidth]{architecture.pdf}}
 \caption{Skip-Gate Architecture. Each layer emits an innovation that is routed forward through learned skip gates \(g_{k \to j}\); the raw token embedding participates as a virtual source at depth 0. At each layer input, the gated skip contributions are summed with the residual stream, which is throttled by the learnable scalar \(\alpha_j\).}\label{fig:2}
 \end{figure}
 

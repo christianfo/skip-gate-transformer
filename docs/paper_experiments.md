@@ -188,7 +188,7 @@ the most likely first question at review.
 **What's missing:**
 One pretrain and one fine-tune. No run with a learnable residual and no skip
 gates exists — verified against all 85 directories in
-`transformer_graph_outputs` (zero have `_lres` without `_skip`). The other two
+`skip_gate_transformer_outputs` (zero have `_lres` without `_skip`). The other two
 runs are §5.2's existing L64 D512 vanilla and gated runs.
 
 **Protocol:**

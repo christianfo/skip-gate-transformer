@@ -419,7 +419,7 @@ def main():
     )
     parser.add_argument(
         "--base-dir",
-        default=os.environ.get("OUTPUT_DIR", r"G:\My Drive\transformer_graph_outputs"),
+        default=os.environ.get("OUTPUT_DIR", r"G:\My Drive\skip_gate_transformer_outputs"),
         help="Directory containing TensorBoard run folders (default: %(default)s)",
     )
     parser.add_argument(

@@ -3,7 +3,7 @@ Print model config, training hyperparameters, and throughput for one or more run
 
 Sources:
   - Model config and step: checkpoints/<run>/latest.pt  (local)
-  - Throughput and val loss: G:/My Drive/transformer_graph_outputs/<run>  (TensorBoard)
+  - Throughput and val loss: G:/My Drive/skip_gate_transformer_outputs/<run>  (TensorBoard)
 
 Usage:
     py tools/run_info.py <run_name> [<run_name> ...]
@@ -20,7 +20,7 @@ from analyze_tb import load_scalars
 # Prefer $OUTPUT_DIR when the environment sets it (the notebook's bootstrap
 # does), so these tools work wherever the runs actually live. The Windows
 # Drive mount stays the fallback for a local session.
-DEFAULT_TB_DIR = os.environ.get("OUTPUT_DIR", r"G:\My Drive\transformer_graph_outputs")
+DEFAULT_TB_DIR = os.environ.get("OUTPUT_DIR", r"G:\My Drive\skip_gate_transformer_outputs")
 DEFAULT_CKPT_DIR = "checkpoints"
 
 

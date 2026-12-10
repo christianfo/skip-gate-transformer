@@ -94,7 +94,7 @@ the entry can be marked ✅ but kept for later regeneration.
 
 ## Figure 2: Skip-Gate Architecture
 
-Already exists as `figures/Transformer-Graph-Architecture.svg` (referenced in paper.md §3.1).
+Already exists as `figures/architecture.svg` (referenced in paper.md §3.1).
 
 **Status.** ✅ rendered. Caption updated (2026-06-25) to mention the embedding source at depth 0; renumbered Figure 1 → Figure 2 (2026-06-26) when topology vs. width chart became Figure 1.
 

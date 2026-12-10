@@ -322,7 +322,7 @@ Run with Drive mounted (Colab) or attached (Windows `G:`):
 
 ```python
 import os
-ROOT = "/content/drive/MyDrive/transformer_graph_outputs"   # or the G: path
+ROOT = "/content/drive/MyDrive/skip_gate_transformer_outputs"   # or the G: path
 docs = open("docs/eval_results.md", encoding="utf-8").read() \
      + open("docs/evaluation_results.txt", encoding="utf-8").read()
 runs = sorted(d for d in os.listdir(ROOT) if os.path.isdir(f"{ROOT}/{d}"))
