@@ -102,7 +102,7 @@ diverges within a few hundred steps; DenseFormer avoids this by making its weigh
 Figure 2 illustrates the mechanism for the first 4 layers of a larger model: innovations produced by each layer are routed forward through learned skip gates, allowing later layers to directly access earlier-layer features without depending on the residual stream to carry them forward.
 
 <div align="center" style="max-width: 800px; margin: auto;">
-  <img src="figures/Transformer-Graph-Architecture.svg" width="800" alt="Skip-Gate Architecture">
+  <img src="figures/architecture.svg" width="800" alt="Skip-Gate Architecture">
   <br>
   <em>Figure 2: Skip-Gate Architecture. Each layer emits an innovation that is routed forward through learned skip gates $g_{k \to j}$; the raw token embedding participates as a virtual source at depth 0. At each layer input, the gated skip contributions are summed with the residual stream, which is throttled by the learnable scalar $\alpha_j$.</em>
 </div>

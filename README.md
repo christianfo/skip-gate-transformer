@@ -16,7 +16,7 @@ Skip-gate routing for deep transformers: a learned scalar per layer-to-layer con
 In short: a GPT-style transformer adds its layers' outputs to one residual stream. We give each layer a set of learnable scalar gates, one per earlier layer within reach, through which it reads those earlier outputs (their *innovations*) directly instead of only through the accumulated stream. The embedding is one more source. A gated model at depth 64 and width 512 adds 2,873 parameters to a 228-million-parameter base.
 
 <table align="center"><tr><td width="600">
-<img src="docs/figures/Transformer-Graph-Architecture.svg" width="600" alt="Skip-gate architecture">
+<img src="docs/figures/architecture.svg" width="600" alt="Skip-gate architecture">
 <p><em>The first layers of a gated model. Each layer emits an innovation that later layers read directly through learned scalar skip gates, and the token embedding is one more source at depth 0. At each layer input the gated contributions are summed with the residual stream, itself throttled by a learnable scalar. The paper's §3 gives the construction and the parameter count.</em></p>
 </td></tr></table>
 
