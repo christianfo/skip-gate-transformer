@@ -53,7 +53,7 @@ The runbook, [`Notebooks/colab_paper_runbook.ipynb`](Notebooks/colab_paper_runbo
 
 1. **Open the runbook in Colab.** Click the badge above. To open another branch or a fork, use File, Open notebook in Colab, choose the GitHub tab, enter the repository (`christianfo/skip-gate-transformer` or your fork), pick the branch, and select `Notebooks/colab_paper_runbook.ipynb`. Colab opens the notebook without saving it. Use File, Save a copy in Drive if you want to keep your edits.
 
-2. **Choose the runtime.** Go to Runtime, Change runtime type. Select the G4 GPU and turn High-RAM on. This is the RTX PRO 6000 Blackwell (96 GB) the paper's runs were made on, available with Colab Pro+. An A100 also works, with the memory-relief flags the runbook attaches to the larger configurations. Do this first, because changing the runtime type restarts the session.
+2. **Choose the runtime.** Go to Runtime, Change runtime type. Select the G4 GPU, which always comes with high RAM. This is the RTX PRO 6000 Blackwell (96 GB) the paper's runs were made on, available with Colab Pro+. An A100 also works, with the memory-relief flags the runbook attaches to the larger configurations. Do this first, because changing the runtime type restarts the session.
 
 3. **Set the repository and the branch, if they are not the defaults.** The first code cell (0.1) clones `main` of this repository. Working from a fork, set `REPO_OWNER` to your GitHub user name. To run a feature branch, set `BRANCH`. The branch you opened the notebook from and the branch this cell clones are independent: the first decides which notebook you see, the second which code runs.
 
@@ -67,7 +67,7 @@ The runbook, [`Notebooks/colab_paper_runbook.ipynb`](Notebooks/colab_paper_runbo
    | 0.4 TensorBoard | Serves the outputs folder in a separate browser window. | Allow the pop-up if the browser blocks it. |
    | 0.5 Run registry | Defines every run in the paper and the helpers `sh()`, `show()`, `log_watch()` and `log_tail()`, then checks the run names against the recorded ones. | The registry self-check prints no failure. |
 
-5. **Run an experiment.** The sections after the banner are numbered like the paper, and none depends on another. Each section cell defines its runs and carries one commented-out launch line per step, such as `# sh(TRUNKS["L64 D512 gated"])`. Delete the leading `# ` on one line and run the cell. Running a cell as written never starts anything.
+5. **Run an experiment.** The sections after the banner are numbered like the paper, and none depends on another. Each section cell defines its runs and carries one commented-out launch line per step, such as `# sh(TRUNKS["L64 D512 gated"])`. Delete the leading `# ` on one line and run the cell. Running a cell as written never starts anything. Section 0.5 of the runbook, "Run registry", explains how a run is written: each one is a `train.py` flag string, the same text you would type at a shell, with the shorthands `BASE`, `GATED` and `FT` for the parts every run shares. It also says where each run is stored and how `show()` prints the fully expanded command. The flags themselves are listed in the table under [Locally](#locally).
 
 6. **Follow a long run.** A pre-train takes hours, and Colab loses a cell's output on a reconnect. Launch with `sh(..., bg=True)`, then call `log_watch()` in the next cell. All output is also appended to `skip_gate_transformer_runbook.log` in My Drive, and `log_tail(match="F1")` pulls the metric lines out of it.
 
