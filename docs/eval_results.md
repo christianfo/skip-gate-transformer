@@ -486,7 +486,7 @@ control §6.1's collapse claim previously lacked.
 
 **Per-layer α profiles — every canonical depth, and the L64 fine-tunes (2026-09-24).**
 `tools/compare_residual_scales.py --buckets 16`, step 14,999, TensorBoard only, read from
-`G:\My Drive\transformer_graph_outputs` locally (no Colab needed). Layers 1-indexed as
+`G:\My Drive\skip_gate_transformer_outputs` locally (no Colab needed). Layers 1-indexed as
 TensorBoard labels them.
 
 *Depth.* The three-part shape — early layers at or above init, a collapsed middle, a ramp

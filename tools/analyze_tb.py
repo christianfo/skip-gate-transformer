@@ -18,7 +18,7 @@ from collections import defaultdict
 # Prefer $OUTPUT_DIR when the environment sets it (the notebook's bootstrap
 # does), so these tools work wherever the runs actually live. The Windows
 # Drive mount stays the fallback for a local session.
-DEFAULT_LOG_DIR = os.environ.get("OUTPUT_DIR", r"G:\My Drive\transformer_graph_outputs")
+DEFAULT_LOG_DIR = os.environ.get("OUTPUT_DIR", r"G:\My Drive\skip_gate_transformer_outputs")
 
 def list_runs(log_dir):
     print(f"\nAvailable runs in: {log_dir}\n")

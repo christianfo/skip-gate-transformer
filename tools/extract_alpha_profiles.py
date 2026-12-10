@@ -14,7 +14,7 @@ from pathlib import Path
 import torch
 import torch.nn.functional as F
 
-DEFAULT_ROOT = os.environ.get("OUTPUT_DIR", r"G:\My Drive\transformer_graph_outputs")
+DEFAULT_ROOT = os.environ.get("OUTPUT_DIR", r"G:\My Drive\skip_gate_transformer_outputs")
 RUNS = {
     "gated_L32": "wikitext-103_gpt_L32_H8_emb512_steps15000_skip21-shock0.5-rlr50.0_lres0.5",
     "gated_L64": "wikitext-103_gpt_L64_H8_emb512_steps15000_skip42-shock0.5-rlr50.0_lres0.5",

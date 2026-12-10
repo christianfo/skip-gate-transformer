@@ -44,8 +44,8 @@ def check_leakage(train_path, val_path):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Audit SQuAD cache files for data leakage.")
-    parser.add_argument("--train", type=str, default="/content/drive/MyDrive/transformer_graph_data/squad_train_processed.txt", help="Path to train cache")
-    parser.add_argument("--val", type=str, default="/content/drive/MyDrive/transformer_graph_data/squad_val_processed.txt", help="Path to val cache")
+    parser.add_argument("--train", type=str, default="/content/drive/MyDrive/skip_gate_transformer_data/squad_train_processed.txt", help="Path to train cache")
+    parser.add_argument("--val", type=str, default="/content/drive/MyDrive/skip_gate_transformer_data/squad_val_processed.txt", help="Path to val cache")
     args = parser.parse_args()
 
     check_leakage(args.train, args.val)
