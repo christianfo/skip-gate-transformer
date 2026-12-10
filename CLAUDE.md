@@ -95,7 +95,7 @@ The CPU fallback is for correctness and unit tests only.
 ### 3. Gate initialization
 Use `--shock-init 0.5` to start gates partially open. Starting closed (`shock_init=0`) gives "dead" skip paths: the gradient `Σ(d_output · innovation)` vanishes when the gate is zero, so the optimizer receives no signal to open it. Math and the binary-threshold empirical finding live in `docs/archive/research_plan.md` Core Narrative §5.
 
-`--gates-lr-multiplier` (a.k.a. router LR multiplier) was previously believed to help (10–50×); recent work has established it does not, and almost all current runs use the default of 1.0. Don't reintroduce it without re-running the ablation.
+`--gates-lr-multiplier` (a.k.a. router LR multiplier) is `50` in every paper run, pre-train and fine-tune, and the run names carry it as `rlr50.0`. The flag's default is 1.0, so a run meant to be comparable with the paper must pass it explicitly. A fine-tune ablation found no measurable effect (TriviaQA at L64: 48.96 F1 with it off against 48.75 with it on). Whether it matters during pre-training is untested (paper §3.4). Don't change the value for canonical runs without running that ablation.
 
 **`--init-residual-scale` defaults to `0.5`** (changed from `1.0` on 2026-05-26). This throttles the per-layer learnable residual `α_j` to half-strength at init when `--learnable-residual` is on, forcing the gated paths to contribute from the start. All canonical paper runs use this value; the old `1.0` default was effectively a no-op. Vanilla (non-gated) runs are unaffected — the flag only takes effect when `--learnable-residual` is enabled.
 

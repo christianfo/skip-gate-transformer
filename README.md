@@ -47,7 +47,33 @@ On WikiText-103 pre-training followed by SQuAD 1.1 fine-tuning, the gates add +1
 
 ### On Colab
 
-Open [`Notebooks/colab_paper_runbook.ipynb`](Notebooks/colab_paper_runbook.ipynb) in Google Colab straight from GitHub (File, Open notebook, GitHub tab), from this repository or from your fork of it. If you work from a fork, change the repository URL in the first cell of Part 0, which otherwise clones this one. Then run Part 0: click the cell headed "Run everything above this line, once per session" and use Runtime, Run before. Part 0 mounts your Google Drive, clones the repository and installs the dependencies. The dataset cache, the model checkpoints and the TensorBoard training logs all live on Drive, in the folders `DATA_DIR` and `OUTPUT_DIR` point at, so they survive a session reset. Every later cell defines the runs of one paper section and carries one commented-out launch line per step. Uncomment a line to start it. The paper's runs were made on a Blackwell RTX PRO 6000 (Colab Pro+); an A100 works with the memory-relief flags the runbook attaches.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/christianfo/skip-gate-transformer/blob/main/Notebooks/colab_paper_runbook.ipynb)
+
+The runbook, [`Notebooks/colab_paper_runbook.ipynb`](Notebooks/colab_paper_runbook.ipynb), holds every experiment in the paper, in paper order. A session goes like this.
+
+1. **Open the runbook in Colab.** Click the badge above. To open another branch or a fork, use File, Open notebook in Colab, choose the GitHub tab, enter the repository (`christianfo/skip-gate-transformer` or your fork), pick the branch, and select `Notebooks/colab_paper_runbook.ipynb`. Colab opens the notebook without saving it. Use File, Save a copy in Drive if you want to keep your edits.
+
+2. **Choose the runtime.** Go to Runtime, Change runtime type. Select the G4 GPU, which always comes with high RAM. This is the RTX PRO 6000 Blackwell (96 GB) the paper's runs were made on, available with Colab Pro+. An A100 also works, with the memory-relief flags the runbook attaches to the larger configurations. Do this first, because changing the runtime type restarts the session.
+
+3. **Set the repository and the branch, if they are not the defaults.** The first code cell (0.1) clones `main` of this repository. Working from a fork, set `REPO_OWNER` to your GitHub user name. To run a feature branch, set `BRANCH`. The branch you opened the notebook from and the branch this cell clones are independent: the first decides which notebook you see, the second which code runs.
+
+4. **Run Part 0.** Scroll to the cell headed "▲ Run everything above this line, once per session", click it, and choose Runtime, Run before (`Ctrl/⌘ + F8`). Approve the Google Drive prompt when it appears. Part 0 runs five steps:
+
+   | Step | What it does | What to check |
+   |---|---|---|
+   | 0.1 Runtime bootstrap | Mounts Drive, clones the repository into `/content/skip-gate-transformer` and installs `requirements.txt`. Creates three folders in My Drive: `skip_gate_transformer_data` (dataset cache), `skip_gate_transformer_outputs` (checkpoints and TensorBoard logs) and `skip_gate_transformer_exp` (throwaway profiling runs). | The last line reads "Bootstrap complete." |
+   | 0.2 GPU diagnostics | Prints the GPU, its memory and the PyTorch and Triton versions. | The GPU is the one you chose in step 2. |
+   | 0.3 Test suite | Runs `tests/cpu/` and `tests/gpu/`. | Every test passes. Do not trust a number from a session where one fails. |
+   | 0.4 TensorBoard | Serves the outputs folder in a separate browser window. | Allow the pop-up if the browser blocks it. |
+   | 0.5 Run registry | Defines every run in the paper and the helpers `sh()`, `show()`, `log_watch()` and `log_tail()`, then checks the run names against the recorded ones. | The registry self-check prints no failure. |
+
+5. **Run an experiment.** The sections after the banner are numbered like the paper, and none depends on another. Each section cell defines its runs and carries one commented-out launch line per step, such as `# sh(TRUNKS["L64 D512 gated"])`. Delete the leading `# ` on one line and run the cell. Running a cell as written never starts anything. Section 0.5 of the runbook, "Run registry", explains how the launch lines are written. A training run is a `train.py` flag string, the same text you would type at a shell, with the shorthands `BASE`, `GATED` and `FT` for the parts every run shares. An evaluation is built from a run by `ev()`, which produces the matching `evaluate.py` command at the paper's sample budget. The section also says where each run is stored, and how `show()` and `evals()` print the fully expanded commands. The flags themselves are listed in the table under [Locally](#locally).
+
+6. **Follow a long run.** A pre-train takes hours, and Colab loses a cell's output on a reconnect. Launch with `sh(..., bg=True)`, then call `log_watch()` in the next cell. All output is also appended to `skip_gate_transformer_runbook.log` in My Drive, and `log_tail(match="F1")` pulls the metric lines out of it.
+
+7. **Start a new session.** After a disconnect or on another day, repeat steps 2 and 4. The dataset cache, the checkpoints and the logs live on Drive, so nothing is rebuilt. Relaunching a training line resumes it from its `latest.pt`.
+
+A full reproduction is about 20 pre-training runs and 25 fine-tunes at 15,000 steps each, which is days of GPU time. Most cells exist so that a single number can be re-derived on demand.
 
 ### Locally
 
